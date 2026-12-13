@@ -1,0 +1,2623 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)file:///C:/Users/Alif/Lestarilog.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lestari Logistik — Sistem Informasi Logistik Terpadu</title>
+  <!-- Tailwind CSS -->
+  <script src="./Lestari Logistik — Sistem Informasi Logistik Terpadu_files/saved_resource"></script>
+  <!-- Google Fonts: Inter -->
+  <link href="./Lestari Logistik — Sistem Informasi Logistik Terpadu_files/css2" rel="stylesheet">
+  <!-- Chart.js -->
+  <script src="./Lestari Logistik — Sistem Informasi Logistik Terpadu_files/chart.umd.min.js.download"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="./Lestari Logistik — Sistem Informasi Logistik Terpadu_files/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            aquaDeep: '#083344',
+            aquaPrimary: '#0891b2',
+            aquaSplash: '#06b6d4',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ecfeff;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #cffafe;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #22d3ee;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0891b2;
+    }
+    .pulse-dot {
+      animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(6, 182, 212, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(6, 182, 212, 0); }
+    }
+    #signature-pad {
+      touch-action: none;
+      cursor: crosshair;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.inset-y-0{top:0px;bottom:0px}.bottom-1{bottom:0.25rem}.bottom-1\.5{bottom:0.375rem}.bottom-5{bottom:1.25rem}.left-0{left:0px}.right-0{right:0px}.right-1{right:0.25rem}.right-1\.5{right:0.375rem}.right-5{right:1.25rem}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.ml-auto{margin-left:auto}.mr-1{margin-right:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-24{height:6rem}.h-28{height:7rem}.h-60{height:15rem}.h-8{height:2rem}.max-h-64{max-height:16rem}.max-h-\[65vh\]{max-height:65vh}.max-h-\[84vh\]{max-height:84vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-24{width:6rem}.w-8{width:2rem}.w-auto{width:auto}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-\[1440px\]{max-width:1440px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-cyan-100\/70 > :not([hidden]) ~ :not([hidden]){border-color:rgb(207 250 254 / 0.7)}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded-tl-xl{border-top-left-radius:0.75rem}.rounded-tr-xl{border-top-right-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-cyan-100{--tw-border-opacity:1;border-color:rgb(207 250 254 / var(--tw-border-opacity, 1))}.border-cyan-200{--tw-border-opacity:1;border-color:rgb(165 243 252 / var(--tw-border-opacity, 1))}.border-cyan-200\/50{border-color:rgb(165 243 252 / 0.5)}.border-cyan-200\/80{border-color:rgb(165 243 252 / 0.8)}.border-cyan-300\/40{border-color:rgb(103 232 249 / 0.4)}.border-cyan-400\/50{border-color:rgb(34 211 238 / 0.5)}.border-cyan-500\/50{border-color:rgb(6 182 212 / 0.5)}.border-cyan-600\/50{border-color:rgb(8 145 178 / 0.5)}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-sky-200\/80{border-color:rgb(186 230 253 / 0.8)}.border-sky-300{--tw-border-opacity:1;border-color:rgb(125 211 252 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-200\/80{border-color:rgb(153 246 228 / 0.8)}.border-teal-600\/50{border-color:rgb(13 148 136 / 0.5)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/30{border-color:rgb(255 255 255 / 0.3)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-cyan-100{--tw-bg-opacity:1;background-color:rgb(207 250 254 / var(--tw-bg-opacity, 1))}.bg-cyan-200{--tw-bg-opacity:1;background-color:rgb(165 243 252 / var(--tw-bg-opacity, 1))}.bg-cyan-300{--tw-bg-opacity:1;background-color:rgb(103 232 249 / var(--tw-bg-opacity, 1))}.bg-cyan-400\/20{background-color:rgb(34 211 238 / 0.2)}.bg-cyan-400\/25{background-color:rgb(34 211 238 / 0.25)}.bg-cyan-50{--tw-bg-opacity:1;background-color:rgb(236 254 255 / var(--tw-bg-opacity, 1))}.bg-cyan-50\/30{background-color:rgb(236 254 255 / 0.3)}.bg-cyan-50\/60{background-color:rgb(236 254 255 / 0.6)}.bg-cyan-50\/70{background-color:rgb(236 254 255 / 0.7)}.bg-cyan-50\/80{background-color:rgb(236 254 255 / 0.8)}.bg-cyan-500{--tw-bg-opacity:1;background-color:rgb(6 182 212 / var(--tw-bg-opacity, 1))}.bg-cyan-600{--tw-bg-opacity:1;background-color:rgb(8 145 178 / var(--tw-bg-opacity, 1))}.bg-cyan-700{--tw-bg-opacity:1;background-color:rgb(14 116 144 / var(--tw-bg-opacity, 1))}.bg-cyan-900\/80{background-color:rgb(22 78 99 / 0.8)}.bg-cyan-950\/60{background-color:rgb(8 51 68 / 0.6)}.bg-cyan-950\/85{background-color:rgb(8 51 68 / 0.85)}.bg-emerald-50\/40{background-color:rgb(236 253 245 / 0.4)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-50\/40{background-color:rgb(255 241 242 / 0.4)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.bg-sky-50\/70{background-color:rgb(240 249 255 / 0.7)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50\/50{background-color:rgb(240 253 250 / 0.5)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-cyan-600{--tw-gradient-from:#0891b2 var(--tw-gradient-from-position);--tw-gradient-to:rgb(8 145 178 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-700{--tw-gradient-from:#0e7490 var(--tw-gradient-from-position);--tw-gradient-to:rgb(14 116 144 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-800{--tw-gradient-from:#155e75 var(--tw-gradient-from-position);--tw-gradient-to:rgb(21 94 117 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-900{--tw-gradient-from:#164e63 var(--tw-gradient-from-position);--tw-gradient-to:rgb(22 78 99 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-950{--tw-gradient-from:#083344 var(--tw-gradient-from-position);--tw-gradient-to:rgb(8 51 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-teal-900{--tw-gradient-from:#134e4a var(--tw-gradient-from-position);--tw-gradient-to:rgb(19 78 74 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-teal-950{--tw-gradient-from:#042f2e var(--tw-gradient-from-position);--tw-gradient-to:rgb(4 47 46 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-cyan-600{--tw-gradient-to:rgb(8 145 178 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0891b2 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-cyan-700{--tw-gradient-to:rgb(14 116 144 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0e7490 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-cyan-800{--tw-gradient-to:rgb(21 94 117 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #155e75 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-teal-800{--tw-gradient-to:rgb(17 94 89 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #115e59 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-cyan-700{--tw-gradient-to:#0e7490 var(--tw-gradient-to-position)}.to-sky-500{--tw-gradient-to:#0ea5e9 var(--tw-gradient-to-position)}.to-sky-600{--tw-gradient-to:#0284c7 var(--tw-gradient-to-position)}.to-teal-400{--tw-gradient-to:#2dd4bf var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.to-teal-700{--tw-gradient-to:#0f766e var(--tw-gradient-to-position)}.to-teal-800{--tw-gradient-to:#115e59 var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-3{padding-bottom:0.75rem}.pb-3\.5{padding-bottom:0.875rem}.pl-10{padding-left:2.5rem}.pl-3\.5{padding-left:0.875rem}.pr-1{padding-right:0.25rem}.pr-11{padding-right:2.75rem}.pr-3\.5{padding-right:0.875rem}.pr-4{padding-right:1rem}.pt-0\.5{padding-top:0.125rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-cyan-100{--tw-text-opacity:1;color:rgb(207 250 254 / var(--tw-text-opacity, 1))}.text-cyan-200{--tw-text-opacity:1;color:rgb(165 243 252 / var(--tw-text-opacity, 1))}.text-cyan-200\/80{color:rgb(165 243 252 / 0.8)}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.text-cyan-50{--tw-text-opacity:1;color:rgb(236 254 255 / var(--tw-text-opacity, 1))}.text-cyan-50\/90{color:rgb(236 254 255 / 0.9)}.text-cyan-600{--tw-text-opacity:1;color:rgb(8 145 178 / var(--tw-text-opacity, 1))}.text-cyan-700{--tw-text-opacity:1;color:rgb(14 116 144 / var(--tw-text-opacity, 1))}.text-cyan-800{--tw-text-opacity:1;color:rgb(21 94 117 / var(--tw-text-opacity, 1))}.text-cyan-900{--tw-text-opacity:1;color:rgb(22 78 99 / var(--tw-text-opacity, 1))}.text-cyan-950{--tw-text-opacity:1;color:rgb(8 51 68 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.text-sky-950{--tw-text-opacity:1;color:rgb(8 47 73 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-50{--tw-text-opacity:1;color:rgb(240 253 250 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/80{color:rgb(255 255 255 / 0.8)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-emerald-600{accent-color:#059669}.accent-rose-600{accent-color:#e11d48}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-cyan-500\/30{--tw-shadow-color:rgb(6 182 212 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-cyan-500 *::selection{--tw-bg-opacity:1;background-color:rgb(6 182 212 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-cyan-500::selection{--tw-bg-opacity:1;background-color:rgb(6 182 212 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:bg-cyan-400:hover{--tw-bg-opacity:1;background-color:rgb(34 211 238 / var(--tw-bg-opacity, 1))}.hover\:bg-cyan-700:hover{--tw-bg-opacity:1;background-color:rgb(14 116 144 / var(--tw-bg-opacity, 1))}.hover\:bg-cyan-800:hover{--tw-bg-opacity:1;background-color:rgb(21 94 117 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:from-cyan-700:hover{--tw-gradient-from:#0e7490 var(--tw-gradient-from-position);--tw-gradient-to:rgb(14 116 144 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-teal-600:hover{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.hover\:text-cyan-800:hover{--tw-text-opacity:1;color:rgb(21 94 117 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:border-cyan-500:focus{--tw-border-opacity:1;border-color:rgb(6 182 212 / var(--tw-border-opacity, 1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-600:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(37 99 235 / var(--tw-ring-opacity, 1))}.focus\:ring-cyan-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(6 182 212 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-nowrap{flex-wrap:nowrap}.sm\:p-6{padding:1.5rem}.sm\:p-9{padding:2.25rem}.sm\:px-0{padding-left:0px;padding-right:0px}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-6{grid-column:span 6 / span 6}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}@media (min-width: 1280px){.xl\:grid-cols-6{grid-template-columns:repeat(6, minmax(0, 1fr))}}</style></head>
+<body class="text-slate-800 antialiased selection:bg-cyan-500 selection:text-white">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-md w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- =========================================================================
+       LAYAR 0: HALAMAN AUTENTIKASI / LOGIN TERPISAH
+       ========================================================================= -->
+  <div id="login-screen" class="min-h-screen bg-gradient-to-br from-cyan-950 via-cyan-700 to-teal-400 flex items-center justify-center p-4 sm:p-6">
+    <div class="max-w-4xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 border border-cyan-200/50">
+      
+      <!-- Left Branding Panel -->
+      <div class="lg:col-span-5 bg-gradient-to-b from-cyan-900 via-cyan-700 to-teal-600 text-white p-8 flex flex-col justify-between">
+        <div class="space-y-5">
+          <div class="flex items-center gap-3.5">
+            <div class="bg-white p-2 rounded-2xl shadow-lg">
+              <!-- Logo Baru Lestari Logistik (Aqua Splash Wave & Leaf) -->
+              <svg class="w-10 h-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <lineargradient id="aquaLogoGrad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#06B6D4"></stop>
+                    <stop offset="100%" stop-color="#0D9488"></stop>
+                  </lineargradient>
+                </defs>
+                <rect x="6" y="6" width="88" height="88" rx="22" fill="url(#aquaLogoGrad)"></rect>
+                <path d="M22 64C34 52 48 74 62 62C70 55 75 56 80 60" stroke="#A5F3FC" stroke-width="5" stroke-linecap="round"></path>
+                <path d="M22 76C36 65 50 84 65 73C71 68 76 69 80 72" stroke="white" stroke-width="4.5" stroke-linecap="round"></path>
+                <path d="M34 24V50H54" stroke="white" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M56 36C56 26 66 20 76 22C77 32 71 42 61 42C58 42 56 39 56 36Z" fill="#CCFBF1"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="text-xl sm:text-2xl font-black tracking-tight block leading-none">Lestari Logistik</span>
+              <span class="text-xs text-cyan-200 font-semibold mt-1 block">Supply Chain &amp; Custody System</span>
+            </div>
+          </div>
+
+          <div class="space-y-2.5 pt-2">
+            <h1 class="text-xl sm:text-2xl font-extrabold leading-snug">Sistem Informasi Logistik &amp; Pengawasan Serah Terima</h1>
+            <p class="text-xs sm:text-sm text-cyan-50/90 leading-relaxed">
+              Portal terpadu dengan pemisahan hak akses peran untuk pengendalian stok, pemindaian QR berantai, bukti penerimaan e-POD, dan penanganan berita acara barang hilang/rusak.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-5 border-t border-white/20 space-y-2 text-xs text-cyan-100">
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-water text-cyan-200"></i>
+            <span>Data tersinkronisasi otomatis antar akun peran</span>
+          </div>
+          <div class="text-[11px] text-cyan-200/80">Lestari Logistik • Platform Distribusi Terpadu</div>
+        </div>
+      </div>
+
+      <!-- Right Login Form -->
+      <div class="lg:col-span-7 p-6 sm:p-9 flex flex-col justify-center space-y-6 bg-white">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-cyan-950">Masuk ke Portal Lestari Logistik</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">Masukkan ID Pengguna dan Kata Sandi sesuai peran entitas Anda.</p>
+        </div>
+
+        <form onsubmit="handleLogin(event)" class="space-y-4">
+          <div>
+            <label for="login-id" class="block text-xs font-bold uppercase tracking-wider text-cyan-900 mb-1.5">ID Pengguna</label>
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-cyan-600">
+                <i class="fa-solid fa-id-badge"></i>
+              </span>
+              <input type="text" id="login-id" required="" placeholder="Masukkan ID Pengguna" class="w-full pl-10 pr-4 py-3 rounded-xl border border-cyan-200 bg-cyan-50/30 text-sm font-bold text-slate-900 focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label for="login-password" class="block text-xs font-bold uppercase tracking-wider text-cyan-900 mb-1.5">Kata Sandi</label>
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-cyan-600">
+                <i class="fa-solid fa-lock"></i>
+              </span>
+              <input type="password" id="login-password" required="" placeholder="Masukkan kata sandi" class="w-full pl-10 pr-11 py-3 rounded-xl border border-cyan-200 bg-cyan-50/30 text-sm font-bold text-slate-900 focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none">
+              <button type="button" onclick="togglePasswordVisibility()" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-cyan-600 hover:text-cyan-800">
+                <i id="pwd-eye-icon" class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-gradient-to-r from-cyan-600 to-teal-500 hover:from-cyan-700 hover:to-teal-600 text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-lg shadow-cyan-500/30 transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Masuk ke Dashboard</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       DASHBOARD 01: MANAJER LOGISTIK (AQUA SPLASH EXECUTIVE THEME)
+       ========================================================================= -->
+  <div id="dashboard-01" class="hidden min-h-screen bg-cyan-50/60">
+    <!-- Top Executive Navbar (Scrolls naturally with page) -->
+    <header class="bg-gradient-to-r from-cyan-950 via-cyan-800 to-teal-700 text-white shadow-lg border-b border-cyan-600/50">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="bg-white p-1.5 rounded-xl shadow-md">
+            <svg class="w-8 h-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="88" height="88" rx="22" fill="#0891B2"></rect>
+              <path d="M22 64C34 52 48 74 62 62C70 55 75 56 80 60" stroke="#A5F3FC" stroke-width="5" stroke-linecap="round"></path>
+              <path d="M22 76C36 65 50 84 65 73C71 68 76 69 80 72" stroke="white" stroke-width="4.5" stroke-linecap="round"></path>
+              <path d="M34 24V50H54" stroke="white" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M56 36C56 26 66 20 76 22C77 32 71 42 61 42C58 42 56 39 56 36Z" fill="#CCFBF1"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="text-base sm:text-lg font-extrabold tracking-tight">Lestari Logistik • Executive Command Center</h1>
+              <span class="text-[10px] font-bold uppercase tracking-wider bg-cyan-400/25 text-cyan-100 border border-cyan-300/40 px-2 py-0.5 rounded-full">Manajer Logistik</span>
+            </div>
+            <p class="text-[11px] text-cyan-100">Pengawasan Kinerja Distribusi, Audit Insiden &amp; Persetujuan Berita Acara (BAP)</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 ml-auto">
+          <div class="hidden md:flex items-center gap-2 bg-white/15 px-3 py-1.5 rounded-xl text-xs">
+            <span class="w-2 h-2 rounded-full bg-cyan-300 pulse-dot"></span>
+            <span class="text-cyan-50 font-medium">ID: 01 • Kepala Divisi Logistik</span>
+          </div>
+          <button onclick="logoutUser()" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold px-4 py-2 rounded-xl shadow transition flex items-center gap-1.5">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Keluar / Ganti Akun</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- 6 Executive KPI Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-cyan-200/80">
+          <span class="text-[11px] font-bold uppercase text-cyan-800 bg-cyan-100 px-2.5 py-1 rounded-lg">Total Jenis Barang</span>
+          <div class="mt-3 flex items-baseline gap-2">
+            <h3 id="kpi-sku" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0</h3>
+            <span class="text-xs text-slate-500">SKU aktif</span>
+          </div>
+          <p class="text-[11px] text-slate-500 mt-1">Terdaftar di Gudang Pusat</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-teal-200/80">
+          <span class="text-[11px] font-bold uppercase text-teal-800 bg-teal-100 px-2.5 py-1 rounded-lg">Stok Layak Pakai</span>
+          <div class="mt-3 flex items-baseline gap-2">
+            <h3 id="kpi-good" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0</h3>
+            <span class="text-xs text-slate-500">unit</span>
+          </div>
+          <p class="text-[11px] text-teal-700 mt-1">Siap didistribusikan</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-sky-200/80">
+          <span class="text-[11px] font-bold uppercase text-sky-800 bg-sky-100 px-2.5 py-1 rounded-lg">Stok Terkunci</span>
+          <div class="mt-3 flex items-baseline gap-2">
+            <h3 id="kpi-reserved" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0</h3>
+            <span class="text-xs text-slate-500">unit</span>
+          </div>
+          <p class="text-[11px] text-sky-700 mt-1">Dalam proses pengiriman</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-amber-200">
+          <span class="text-[11px] font-bold uppercase text-amber-800 bg-amber-100 px-2.5 py-1 rounded-lg">Karantina (Rusak)</span>
+          <div class="mt-3 flex items-baseline gap-2">
+            <h3 id="kpi-quarantine" class="text-2xl sm:text-3xl font-extrabold text-amber-700">0</h3>
+            <span class="text-xs text-slate-500">unit</span>
+          </div>
+          <p class="text-[11px] text-amber-800 mt-1">Menunggu Retur / Write-Off</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-rose-200">
+          <span class="text-[11px] font-bold uppercase text-rose-700 bg-rose-100 px-2.5 py-1 rounded-lg">Barang Hilang</span>
+          <div class="mt-3 flex items-baseline gap-2">
+            <h3 id="kpi-lost" class="text-2xl sm:text-3xl font-extrabold text-rose-600">0</h3>
+            <span class="text-xs text-slate-500">unit</span>
+          </div>
+          <p class="text-[11px] text-rose-600 mt-1">Terlacak PIC terakhir</p>
+        </div>
+
+        <div class="bg-gradient-to-br from-cyan-900 via-cyan-700 to-teal-600 text-white rounded-2xl p-4 shadow-md">
+          <span class="text-[11px] font-bold uppercase text-cyan-100 bg-white/15 px-2.5 py-1 rounded-lg">Rasio Hilang/Rusak</span>
+          <div class="mt-3 flex items-baseline gap-2">
+            <h3 id="kpi-rate" class="text-2xl sm:text-3xl font-extrabold text-white">0.0%</h3>
+            <span class="text-xs text-cyan-100">insiden</span>
+          </div>
+          <p class="text-[11px] text-cyan-100 mt-1">Target SLA: <span class="text-cyan-200 font-semibold">&lt; 2.0%</span></p>
+        </div>
+      </div>
+
+      <!-- Pusat Persetujuan Berita Acara Pemeriksaan (BAP) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-cyan-200/80 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-100 pb-3.5">
+          <div>
+            <h2 class="text-base sm:text-lg font-extrabold text-cyan-950 flex items-center gap-2">
+              <i class="fa-solid fa-gavel text-cyan-600"></i>
+              Pusat Persetujuan Berita Acara Pemeriksaan (BAP) Insiden
+            </h2>
+            <p class="text-xs text-slate-500">Audit bukti foto fisik, verifikasi penanggung jawab pemindaian QR terakhir, serta putuskan tindak lanjut penyelesaian stok</p>
+          </div>
+          <span id="mgr-pending-badge" class="text-xs font-bold bg-rose-100 text-rose-700 px-3 py-1 rounded-full">0 Menunggu Keputusan</span>
+        </div>
+
+        <div id="bap-list-container" class="space-y-5"></div>
+      </div>
+
+      <!-- Analitik Visual & Riwayat Aktivitas -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 bg-white rounded-2xl p-5 shadow-sm border border-cyan-200/80 flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-bold text-cyan-950">Proporsi Kondisi Stok Gudang</h3>
+            <p class="text-xs text-slate-500 mb-4">Perbandingan stok layak pakai dengan stok dalam karantina dan hilang</p>
+            <div class="relative h-60 w-full">
+              <canvas id="stockChart"></canvas>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-cyan-100 space-y-1.5 text-xs">
+            <div class="flex items-center justify-between">
+              <span class="text-slate-500">Total Valuasi Aset Layak Pakai:</span>
+              <strong id="kpi-asset-value" class="text-cyan-800 text-sm font-extrabold">Rp 0</strong>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-slate-500">Total Estimasi Nilai Insiden:</span>
+              <strong id="kpi-loss-value" class="text-rose-600 text-sm font-extrabold">Rp 0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white rounded-2xl p-5 shadow-sm border border-cyan-200/80 flex flex-col">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h3 class="text-base font-bold text-cyan-950">Jejak Aktivitas Lintas Entitas Terbaru</h3>
+              <p class="text-xs text-slate-500">Pemantauan otomatis seluruh transaksi dari Pemohon (04), Gudang (02), dan Vendor (03)</p>
+            </div>
+            <span class="text-[11px] font-semibold bg-cyan-100 text-cyan-800 px-2.5 py-1 rounded-lg">Real-Time</span>
+          </div>
+          <div id="audit-log-list" class="space-y-2.5 max-h-64 overflow-y-auto pr-1 text-xs"></div>
+        </div>
+      </div>
+
+      <!-- Data Lengkap Kartu Stok & Valuasi Inventori (Khusus Manajer) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-cyan-200/80 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-100 pb-3.5">
+          <div>
+            <h3 class="text-base sm:text-lg font-extrabold text-cyan-950 flex items-center gap-2">
+              <i class="fa-solid fa-warehouse text-cyan-600"></i>
+              Rekapitulasi Kartu Stok &amp; Valuasi Aset Gudang Pusat
+            </h3>
+            <p class="text-xs text-slate-500">Rincian lengkap setiap jenis barang, harga satuan, ketersediaan stok layak, karantina, hingga nilai kerugian</p>
+          </div>
+          <span id="mgr-total-unit-badge" class="text-xs font-bold bg-cyan-100 text-cyan-900 px-3 py-1 rounded-full">0 Total Unit Fisik</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-cyan-200 text-[11px] font-bold uppercase tracking-wider text-cyan-950 bg-cyan-50">
+                <th class="py-3 px-3 rounded-tl-xl">Foto &amp; Detail Barang</th>
+                <th class="py-3 px-3 text-right">Harga Satuan</th>
+                <th class="py-3 px-3 text-center text-teal-700">Layak</th>
+                <th class="py-3 px-3 text-center text-sky-700">Terkunci</th>
+                <th class="py-3 px-3 text-center text-amber-700">Karantina</th>
+                <th class="py-3 px-3 text-center text-rose-700">Hilang</th>
+                <th class="py-3 px-3 text-right rounded-tr-xl">Nilai Stok Layak</th>
+              </tr>
+            </thead>
+            <tbody id="mgr-inventory-table" class="divide-y divide-cyan-100/70 text-xs sm:text-sm"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Monitor Lengkap Seluruh Permintaan & Distribusi (MR / DO) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-cyan-200/80 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-100 pb-3.5">
+          <div>
+            <h3 class="text-base sm:text-lg font-extrabold text-cyan-950 flex items-center gap-2">
+              <i class="fa-solid fa-truck-fast text-cyan-600"></i>
+              Monitor Lengkap Permintaan &amp; Pengiriman Barang (MR / DO)
+            </h3>
+            <p class="text-xs text-slate-500">Pelacakan status seluruh transaksi distribusi unit kerja beserta penanggung jawab pemindaian terakhir</p>
+          </div>
+          <span id="mgr-mr-count-badge" class="text-xs font-bold bg-cyan-100 text-cyan-900 px-3 py-1 rounded-full">0 Transaksi</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-cyan-200 text-[11px] font-bold uppercase tracking-wider text-cyan-950 bg-cyan-50">
+                <th class="py-3 px-3 rounded-tl-xl">No. MR / DO</th>
+                <th class="py-3 px-3">Unit Pemohon &amp; PIC</th>
+                <th class="py-3 px-3">Barang &amp; Jumlah</th>
+                <th class="py-3 px-3">PIC Scan Terakhir</th>
+                <th class="py-3 px-3">Status Pengiriman</th>
+                <th class="py-3 px-3 text-right rounded-tr-xl">Riwayat</th>
+              </tr>
+            </thead>
+            <tbody id="mgr-shipments-table" class="divide-y divide-cyan-100/70 text-xs sm:text-sm"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       DASHBOARD 02: ADMIN GUDANG & KURIR (AQUA SPLASH OPERATIONS)
+       ========================================================================= -->
+  <div id="dashboard-02" class="hidden min-h-screen bg-cyan-50/70">
+    <!-- Top Warehouse & Courier Navbar (Scrolls naturally with page) -->
+    <header class="bg-gradient-to-r from-teal-900 via-cyan-700 to-sky-600 text-white shadow-lg border-b border-cyan-500/50">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="bg-white p-1.5 rounded-xl shadow-md">
+            <svg class="w-8 h-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="88" height="88" rx="22" fill="#06B6D4"></rect>
+              <path d="M22 64C34 52 48 74 62 62C70 55 75 56 80 60" stroke="#A5F3FC" stroke-width="5" stroke-linecap="round"></path>
+              <path d="M22 76C36 65 50 84 65 73C71 68 76 69 80 72" stroke="white" stroke-width="4.5" stroke-linecap="round"></path>
+              <path d="M34 24V50H54" stroke="white" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M56 36C56 26 66 20 76 22C77 32 71 42 61 42C58 42 56 39 56 36Z" fill="#CCFBF1"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="text-base sm:text-lg font-extrabold tracking-tight">Lestari Logistik • Operasional Gudang Pusat &amp; Armada Kurir</h1>
+              <span class="text-[10px] font-bold uppercase tracking-wider bg-white/20 text-white border border-white/30 px-2 py-0.5 rounded-full">Gudang &amp; Kurir</span>
+            </div>
+            <p class="text-[11px] text-cyan-100">Pemeriksaan Kualitas (QC), Pemindaian QR Berantai &amp; Penerimaan Barang Masuk</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 ml-auto">
+          <button onclick="openInboundModal()" class="bg-cyan-500 hover:bg-cyan-400 text-cyan-950 text-xs font-extrabold px-3.5 py-2 rounded-xl shadow transition flex items-center gap-1.5">
+            <i class="fa-solid fa-truck-ramp-box"></i>
+            <span>QC Barang Masuk (Inbound)</span>
+          </button>
+          <button onclick="logoutUser()" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold px-4 py-2 rounded-xl shadow transition flex items-center gap-1.5">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Keluar / Ganti Akun</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- Operational Summary Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-cyan-200 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-cyan-800 uppercase">Antrean QC &amp; Packing Gudang</span>
+            <h3 id="w-kpi-qc" class="text-3xl font-extrabold text-slate-900 mt-1">0</h3>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-box-open"></i>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-teal-200 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-teal-800 uppercase">Siap Kirim &amp; Dalam Transit Kurir</span>
+            <h3 id="w-kpi-transit" class="text-3xl font-extrabold text-teal-700 mt-1">0</h3>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-sky-200 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-sky-800 uppercase">Total Jenis Barang Gudang</span>
+            <h3 id="w-kpi-sku" class="text-3xl font-extrabold text-slate-900 mt-1">0</h3>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-warehouse"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Antrean Tugas QC Gudang & Estafet Kurir -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-cyan-200 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-100 pb-3.5">
+          <div>
+            <h2 class="text-base sm:text-lg font-extrabold text-cyan-950 flex items-center gap-2">
+              <i class="fa-solid fa-qrcode text-cyan-600"></i>
+              Antrean Tugas QC Gudang &amp; Pemindaian Estafet Kurir
+            </h2>
+            <p class="text-xs text-slate-500">Lakukan foto kondisi awal (QC Pre-Pack), serah terima QR ke armada kurir, hingga konfirmasi tiba di tujuan</p>
+          </div>
+          <span id="e3-tasks-count" class="text-xs font-bold bg-cyan-100 text-cyan-900 px-3 py-1 rounded-full">0 Tugas</span>
+        </div>
+
+        <div id="e3-tasks-container" class="space-y-3.5"></div>
+      </div>
+
+      <!-- Tabel Kartu Stok Gudang Real-Time -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-cyan-200 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-100 pb-3.5">
+          <div>
+            <h3 class="text-base sm:text-lg font-extrabold text-cyan-950 flex items-center gap-2">
+              <i class="fa-solid fa-boxes-stacked text-cyan-600"></i>
+              Kartu Stok Gudang Pusat (Real-Time)
+            </h3>
+            <p class="text-xs text-slate-500">Pemisahan otomatis antara stok layak pakai, stok terkunci pengiriman, stok karantina rusak, dan barang hilang</p>
+          </div>
+          <button onclick="openInboundModal()" class="bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-sm transition">
+            <i class="fa-solid fa-plus mr-1"></i>Catat Barang Masuk
+          </button>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-cyan-200 text-[11px] font-bold uppercase tracking-wider text-cyan-950 bg-cyan-50">
+                <th class="py-3 px-3 rounded-tl-xl">Foto &amp; Nama Barang</th>
+                <th class="py-3 px-3">Kategori</th>
+                <th class="py-3 px-3 text-center text-teal-700">Stok Layak</th>
+                <th class="py-3 px-3 text-center text-sky-700">Terkunci</th>
+                <th class="py-3 px-3 text-center text-amber-700">Karantina</th>
+                <th class="py-3 px-3 text-center text-rose-700 rounded-tr-xl">Hilang</th>
+              </tr>
+            </thead>
+            <tbody id="e3-inventory-table" class="divide-y divide-cyan-100/70 text-xs sm:text-sm"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       DASHBOARD 03: SUPPLIER / VENDOR (AQUA SPLASH B2B PARTNER THEME)
+       ========================================================================= -->
+  <div id="dashboard-03" class="hidden min-h-screen bg-teal-50/50">
+    <!-- Top B2B Vendor Navbar (Scrolls naturally with page) -->
+    <header class="bg-gradient-to-r from-teal-950 via-teal-800 to-cyan-700 text-white shadow-lg border-b border-teal-600/50">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="bg-white p-1.5 rounded-xl shadow-md">
+            <svg class="w-8 h-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="88" height="88" rx="22" fill="#0D9488"></rect>
+              <path d="M22 64C34 52 48 74 62 62C70 55 75 56 80 60" stroke="#A5F3FC" stroke-width="5" stroke-linecap="round"></path>
+              <path d="M22 76C36 65 50 84 65 73C71 68 76 69 80 72" stroke="white" stroke-width="4.5" stroke-linecap="round"></path>
+              <path d="M34 24V50H54" stroke="white" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M56 36C56 26 66 20 76 22C77 32 71 42 61 42C58 42 56 39 56 36Z" fill="#CCFBF1"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="text-base sm:text-lg font-extrabold tracking-tight">Lestari Logistik • Portal Mitra Supplier &amp; Vendor</h1>
+              <span class="text-[10px] font-bold uppercase tracking-wider bg-cyan-400/20 text-cyan-100 border border-cyan-300/40 px-2 py-0.5 rounded-full">Partner B2B</span>
+            </div>
+            <p class="text-[11px] text-teal-100">Pemenuhan Pesanan Pembelian (PO), Surat Jalan &amp; Penyelesaian Retur Barang Cacat</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 ml-auto">
+          <div class="hidden md:flex items-center gap-2 bg-white/15 px-3 py-1.5 rounded-xl text-xs">
+            <span class="w-2 h-2 rounded-full bg-cyan-300 pulse-dot"></span>
+            <span class="text-teal-50 font-medium">ID: 03 • Mitra Vendor Terdaftar</span>
+          </div>
+          <button onclick="logoutUser()" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold px-4 py-2 rounded-xl shadow transition flex items-center gap-1.5">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Keluar / Ganti Akun</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- B2B Summary Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-cyan-200 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-cyan-800 uppercase">PO Menunggu Pengiriman</span>
+            <h3 id="v-kpi-po" class="text-3xl font-extrabold text-slate-900 mt-1">0</h3>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-file-invoice"></i>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-amber-200 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-amber-800 uppercase">Dokumen Retur Barang Cacat</span>
+            <h3 id="v-kpi-retur" class="text-3xl font-extrabold text-amber-700 mt-1">0</h3>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-rotate-left"></i>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-teal-200 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-600 uppercase">Status Kemitraan</span>
+            <h3 class="text-lg font-extrabold text-teal-700 mt-1">Aktif &amp; Terverifikasi</h3>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two-Column Workspace: Retur Barang Cacat & Purchase Order -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left: Berita Acara Retur -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-5 shadow-sm border border-cyan-200 space-y-4">
+          <div class="flex items-center justify-between border-b border-cyan-100 pb-3">
+            <div>
+              <h2 class="text-base font-bold text-cyan-950 flex items-center gap-2">
+                <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
+                Klaim &amp; Berita Acara Retur Barang Cacat
+              </h2>
+              <p class="text-xs text-slate-500">Dilengkapi foto bukti kerusakan dari Gudang/Penerima untuk pengiriman unit pengganti</p>
+            </div>
+            <span id="e2-retur-count" class="text-xs font-bold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full">0 Retur</span>
+          </div>
+
+          <div id="e2-retur-list" class="space-y-4"></div>
+        </div>
+
+        <!-- Right: Purchase Order (PO) -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-5 shadow-sm border border-cyan-200 space-y-4">
+          <div class="flex items-center justify-between border-b border-cyan-100 pb-3">
+            <div>
+              <h2 class="text-base font-bold text-cyan-950 flex items-center gap-2">
+                <i class="fa-solid fa-truck-fast text-cyan-600"></i>
+                Pesanan Pembelian (PO) &amp; Restock Pengganti
+              </h2>
+              <p class="text-xs text-slate-500">Kirim pesanan beserta Surat Jalan menuju pemeriksaan QC Inbound Gudang</p>
+            </div>
+            <span id="e2-po-count" class="text-xs font-bold bg-cyan-100 text-cyan-900 px-2.5 py-1 rounded-full">0 PO</span>
+          </div>
+
+          <div id="e2-po-list" class="space-y-4"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       DASHBOARD 04: UNIT PEMOHON / PENERIMA (AQUA SPLASH INTERNAL SERVICE)
+       ========================================================================= -->
+  <div id="dashboard-04" class="hidden min-h-screen bg-cyan-50/60">
+    <!-- Top Unit Service Navbar (Scrolls naturally with page) -->
+    <header class="bg-gradient-to-r from-cyan-700 via-cyan-600 to-sky-500 text-white shadow-lg border-b border-cyan-400/50">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="bg-white p-1.5 rounded-xl shadow-md">
+            <svg class="w-8 h-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="88" height="88" rx="22" fill="#0891B2"></rect>
+              <path d="M22 64C34 52 48 74 62 62C70 55 75 56 80 60" stroke="#A5F3FC" stroke-width="5" stroke-linecap="round"></path>
+              <path d="M22 76C36 65 50 84 65 73C71 68 76 69 80 72" stroke="white" stroke-width="4.5" stroke-linecap="round"></path>
+              <path d="M34 24V50H54" stroke="white" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M56 36C56 26 66 20 76 22C77 32 71 42 61 42C58 42 56 39 56 36Z" fill="#CCFBF1"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="text-base sm:text-lg font-extrabold tracking-tight">Lestari Logistik • Layanan Unit Pemohon &amp; Penerima</h1>
+              <span class="text-[10px] font-bold uppercase tracking-wider bg-white/20 text-white border border-white/30 px-2 py-0.5 rounded-full">Unit Kerja</span>
+            </div>
+            <p class="text-[11px] text-cyan-50">Pengajuan Permintaan Barang (MR), Pelacakan Pengiriman &amp; Tanda Tangan Digital e-POD</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 ml-auto">
+          <div class="hidden md:flex items-center gap-2 bg-white/15 px-3 py-1.5 rounded-xl text-xs">
+            <span class="w-2 h-2 rounded-full bg-cyan-200 pulse-dot"></span>
+            <span class="text-white font-medium">ID: 04 • Unit Pemohon &amp; Penerima</span>
+          </div>
+          <button onclick="logoutUser()" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold px-4 py-2 rounded-xl shadow transition flex items-center gap-1.5">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Keluar / Ganti Akun</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left: Formulir Permintaan Barang (MR) -->
+        <div class="lg:col-span-5 bg-white rounded-2xl shadow-sm border border-cyan-200 overflow-hidden self-start">
+          <div class="bg-gradient-to-r from-cyan-600 to-teal-500 px-5 py-4 text-white">
+            <h2 class="font-bold text-base flex items-center gap-2">
+              <i class="fa-solid fa-file-circle-plus"></i>
+              Buat Permintaan Barang Baru (MR)
+            </h2>
+            <p class="text-xs text-cyan-50 mt-0.5">Stok layak pakai otomatis dikunci agar tidak tertukar dengan unit lain</p>
+          </div>
+
+          <form onsubmit="handleCreateMR(event)" class="p-5 space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Unit Kerja Pemohon</label>
+              <select id="mr-unit" required="" class="w-full rounded-xl border border-cyan-200 px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-cyan-500 outline-none">
+                <option value="Unit Laboratorium">Unit Laboratorium</option>
+                <option value="Unit Kasir Cabang">Unit Kasir Cabang</option>
+                <option value="Unit Akademik &amp; Kemahasiswaan">Unit Akademik &amp; Kemahasiswaan</option>
+                <option value="Unit Operasional Kampus">Unit Operasional Kampus</option>
+                <option value="Unit IT &amp; Infrastruktur">Unit IT &amp; Infrastruktur</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Nama Penanggung Jawab (PIC Unit)</label>
+              <input type="text" id="mr-pic" required="" value="Hendra Wijaya (Staf Unit)" placeholder="Masukkan nama lengkap" class="w-full rounded-xl border border-cyan-200 px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-cyan-500 outline-none">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-bold text-slate-700 mb-1">Pilih Jenis Barang</label>
+                <select id="mr-sku" onchange="updateMrStockHint()" required="" class="w-full rounded-xl border border-cyan-200 px-3 py-2.5 text-sm focus:ring-2 focus:ring-cyan-500 outline-none"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Jumlah (Unit)</label>
+                <input type="number" id="mr-qty" min="1" value="3" required="" class="w-full rounded-xl border border-cyan-200 px-3 py-2.5 text-sm font-bold focus:ring-2 focus:ring-cyan-500 outline-none">
+              </div>
+            </div>
+
+            <!-- Preview Foto Produk Terpilih -->
+            <div class="bg-cyan-50/80 border border-cyan-200 rounded-2xl p-3.5 flex items-center gap-3.5">
+              <div class="relative group cursor-pointer flex-shrink-0" onclick="openCurrentMrPhotoLightbox()">
+                <img id="mr-item-preview-img" src="file:///C:/Users/Alif/Lestarilog.html" alt="Foto Barang" class="w-20 h-20 rounded-xl object-cover border border-cyan-200 bg-white shadow-sm">
+                <span class="absolute bottom-1 right-1 bg-cyan-900/80 text-white text-[9px] px-1.5 py-0.5 rounded-md">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i>
+                </span>
+              </div>
+              <div class="flex-1 min-w-0 space-y-1">
+                <span id="mr-item-preview-sku" class="text-[10px] font-extrabold uppercase tracking-wider text-cyan-800 bg-cyan-100 px-2 py-0.5 rounded">SKU-001</span>
+                <h4 id="mr-item-preview-name" class="text-xs sm:text-sm font-extrabold text-slate-900 truncate">Mikroskop Digital Binokuler HD</h4>
+                <div class="text-xs text-cyan-950 flex items-center justify-between pt-0.5">
+                  <span>Stok layak gudang:</span>
+                  <strong id="mr-available-qty" class="text-sm font-extrabold text-cyan-700">0 unit</strong>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Keterangan Keperluan</label>
+              <textarea id="mr-notes" rows="2" class="w-full rounded-xl border border-cyan-200 px-3.5 py-2 text-sm focus:ring-2 focus:ring-cyan-500 outline-none">Kebutuhan operasional rutin unit kerja.</textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-gradient-to-r from-cyan-600 to-teal-500 hover:from-cyan-700 hover:to-teal-600 text-white text-sm font-bold py-3 px-4 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-paper-plane"></i> Ajukan Permintaan &amp; Kunci Stok
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Pelacakan & Verifikasi Penerimaan e-POD -->
+        <div class="lg:col-span-7 bg-white rounded-2xl p-5 shadow-sm border border-cyan-200 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-100 pb-3">
+            <div>
+              <h2 class="text-base font-bold text-cyan-950 flex items-center gap-2">
+                <i class="fa-solid fa-truck-ramp-box text-cyan-600"></i>
+                Daftar Permintaan &amp; Verifikasi Penerimaan (e-POD)
+              </h2>
+              <p class="text-xs text-slate-500">Periksa posisi pemindaian terakhir dan lakukan konfirmasi tanda tangan e-POD saat paket tiba</p>
+            </div>
+            <span id="e1-shipments-count" class="text-xs font-bold bg-cyan-100 text-cyan-900 px-3 py-1 rounded-full">0 Transaksi</span>
+          </div>
+
+          <div id="e1-cards-container" class="space-y-3.5"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 1: PEMINDAIAN QR ESTAFET, QC FOTO & VERIFIKASI e-POD
+       ========================================================================= -->
+  <div id="handover-modal" class="fixed inset-0 z-50 hidden bg-cyan-950/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-cyan-200 overflow-hidden my-auto">
+      <div class="bg-gradient-to-r from-cyan-900 to-teal-800 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <i class="fa-solid fa-qrcode text-xl text-cyan-300"></i>
+          <div>
+            <h3 id="modal-handover-title" class="font-bold text-base">Pemindaian QR Estafet &amp; Bukti Kondisi</h3>
+            <p id="modal-handover-subtitle" class="text-xs text-cyan-100">MR-2026-201</p>
+          </div>
+        </div>
+        <button onclick="closeHandoverModal()" class="text-white/80 hover:text-white text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5 max-h-[84vh] overflow-y-auto">
+        <!-- Ringkasan Visual Foto Barang & Kondisi Awal -->
+        <div class="bg-slate-900 text-white rounded-2xl p-4 flex flex-wrap sm:flex-nowrap items-center gap-4">
+          <div class="relative cursor-pointer flex-shrink-0" onclick="openLightbox(document.getElementById('modal-item-photo').src, document.getElementById('modal-item-title').textContent, 'Foto Referensi Produk &amp; Standar Kondisi Fisik Gudang')">
+            <img id="modal-item-photo" src="file:///C:/Users/Alif/Lestarilog.html" alt="Foto Barang" class="w-24 h-24 rounded-xl object-cover bg-white border-2 border-slate-700">
+            <span class="absolute bottom-1.5 right-1.5 bg-blue-600 text-white text-[10px] px-1.5 py-0.5 rounded shadow">
+              <i class="fa-solid fa-expand"></i>
+            </span>
+          </div>
+          <div class="space-y-1 flex-1 min-w-0">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-400">Standar Verifikasi Visual Barang</span>
+            <h4 id="modal-item-title" class="text-sm sm:text-base font-extrabold text-white truncate">Nama Barang</h4>
+            <p id="modal-item-meta" class="text-xs text-slate-300">Jumlah &amp; Tujuan Unit</p>
+            <p class="text-[11px] text-slate-400">Klik foto barang untuk memperbesar dan membandingkan kondisi fisik paket.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Riwayat Serah Terima -->
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-2.5">Riwayat Serah Terima Berantai (Chain of Custody)</h4>
+          <div id="modal-coc-timeline" class="space-y-2 text-xs"></div>
+        </div>
+
+        <!-- Form Aksi Tahap Berikutnya -->
+        <form id="handover-form" onsubmit="submitHandoverStep(event)" class="space-y-4">
+          <input type="hidden" id="handover-mr-id">
+          <input type="hidden" id="handover-stage">
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Nama Petugas / PIC Pemindai</label>
+              <input type="text" id="handover-pic" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Nomor Label QR Paket</label>
+              <input type="text" id="handover-qr" readonly="" class="w-full rounded-xl border border-slate-200 bg-slate-100 px-3 py-2 text-sm font-semibold text-slate-700">
+            </div>
+          </div>
+
+          <!-- Pilihan Kondisi Fisik & Bukti Foto -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5">Hasil Pemeriksaan Fisik &amp; Lampiran Foto Bukti</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <label class="cursor-pointer border rounded-xl p-3 flex items-center gap-2.5 text-xs hover:bg-emerald-50 border-emerald-300 bg-emerald-50/40">
+                <input type="radio" name="photo-evidence" value="UTUH" checked="" onchange="toggleIncidentFields()" class="accent-emerald-600">
+                <span class="font-bold text-emerald-900"><i class="fa-solid fa-camera text-emerald-600 mr-1"></i> Kondisi Lengkap &amp; 100% Utuh</span>
+              </label>
+              <label class="cursor-pointer border rounded-xl p-3 flex items-center gap-2.5 text-xs hover:bg-rose-50 border-rose-300 bg-rose-50/40">
+                <input type="radio" name="photo-evidence" value="INSIDEN" onchange="toggleIncidentFields()" class="accent-rose-600">
+                <span class="font-bold text-rose-900"><i class="fa-solid fa-triangle-exclamation text-rose-600 mr-1"></i> Laporkan Kerusakan / Selisih Hilang</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Form Insiden (Jika Rusak/Hilang dipilih) -->
+          <div id="incident-input-box" class="hidden bg-rose-50 border-2 border-rose-300 rounded-xl p-4 space-y-3">
+            <div class="flex items-center gap-2 text-rose-800 font-bold text-xs">
+              <i class="fa-solid fa-shield-virus"></i>
+              <span>Pelaporan Insiden — Stok Otomatis Dibekukan &amp; Tiket BAP Diterbitkan</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-[11px] font-bold text-rose-900 mb-1">Jumlah Barang Rusak (Karantina)</label>
+                <input type="number" id="inc-qty-damaged" min="0" value="1" class="w-full rounded-lg border border-rose-300 px-3 py-1.5 text-sm font-bold bg-white">
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-rose-900 mb-1">Jumlah Barang Hilang / Kurang</label>
+                <input type="number" id="inc-qty-lost" min="0" value="0" class="w-full rounded-lg border border-rose-300 px-3 py-1.5 text-sm font-bold bg-white">
+              </div>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-rose-900 mb-1">Keterangan Kronologi Kejadian</label>
+              <input type="text" id="inc-desc" value="Kemasan penyok dan unit mengalami kerusakan fisik saat pemeriksaan serah terima." class="w-full rounded-lg border border-rose-300 px-3 py-1.5 text-sm bg-white">
+            </div>
+          </div>
+
+          <!-- Kanvas Tanda Tangan Digital Penerima (Khusus tahap e-POD) -->
+          <div id="epod-sign-box" class="hidden space-y-2.5 bg-sky-50/70 border border-sky-200 rounded-xl p-3.5">
+            <div class="flex items-center justify-between">
+              <label class="block text-xs font-bold text-sky-950">Tanda Tangan Digital Penerima (e-POD)</label>
+              <button type="button" onclick="clearSignaturePad()" class="text-[11px] font-semibold text-sky-700 hover:underline">
+                <i class="fa-solid fa-eraser mr-1"></i>Hapus Tanda Tangan
+              </button>
+            </div>
+            <div class="bg-white border-2 border-dashed border-sky-300 rounded-xl overflow-hidden">
+              <canvas id="signature-pad" class="w-full h-28 block"></canvas>
+            </div>
+            <input type="text" id="handover-sign" placeholder="Nama lengkap penerima barang" class="w-full rounded-xl border border-sky-300 bg-white px-3 py-2 text-xs font-medium">
+          </div>
+
+          <div class="flex items-center justify-end gap-2 pt-3 border-t border-slate-100">
+            <button type="button" onclick="closeHandoverModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+            <button type="submit" id="handover-submit-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl shadow-md transition flex items-center gap-2">
+              <i class="fa-solid fa-check-double"></i> Konfirmasi &amp; Simpan
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 2: PENERIMAAN BARANG MASUK & QC INBOUND (ADMIN 02)
+       ========================================================================= -->
+  <div id="inbound-modal" class="fixed inset-0 z-50 hidden bg-cyan-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-cyan-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-cyan-800 to-teal-700 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-truck-ramp-box text-lg"></i>
+          <h3 class="font-bold text-base">Pemeriksaan Kualitas Barang Masuk (QC Inbound)</h3>
+        </div>
+        <button onclick="closeInboundModal()" class="text-white/80 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form onsubmit="handleInboundSubmit(event)" class="p-6 space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Nama Mitra Supplier / Vendor</label>
+          <select id="inb-vendor" class="w-full rounded-xl border border-cyan-200 px-3 py-2 text-sm">
+            <option value="PT Nusantara Medika &amp; Lab">PT Nusantara Medika &amp; Lab</option>
+            <option value="CV TechPrint Indonesia">CV TechPrint Indonesia</option>
+            <option value="PT Global Logistik Perangkat">PT Global Logistik Perangkat</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Pilih Jenis Barang</label>
+          <select id="inb-sku" class="w-full rounded-xl border border-cyan-200 px-3 py-2 text-sm"></select>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-teal-700 mb-1">Jumlah Lolos QC (Stok Layak)</label>
+            <input type="number" id="inb-good" min="0" value="10" required="" class="w-full rounded-xl border border-cyan-200 px-3 py-2 text-sm font-bold">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-rose-700 mb-1">Jumlah Cacat / Rusak (Retur)</label>
+            <input type="number" id="inb-bad" min="0" value="0" required="" class="w-full rounded-xl border border-cyan-200 px-3 py-2 text-sm font-bold">
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-600 bg-cyan-50/70 p-3 rounded-xl border border-cyan-200">
+          <i class="fa-solid fa-info-circle text-cyan-700 mr-1"></i> Unit yang ditemukan cacat saat bongkar muat langsung masuk ke <strong>Stok Karantina</strong> dan diterbitkan Berita Acara untuk persetujuan Manajer (ID 01) &amp; Retur ke Vendor (ID 03).
+        </p>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeInboundModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+          <button type="submit" class="bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold px-5 py-2.5 rounded-xl shadow">Simpan Hasil QC Inbound</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 3: LIGHTBOX PERBESAR FOTO BARANG & BUKTI KONDISI FISIK
+       ========================================================================= -->
+  <div id="photo-lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-cyan-950/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl overflow-hidden border border-cyan-200">
+      <div class="bg-gradient-to-r from-cyan-900 to-teal-800 text-white px-5 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <i class="fa-solid fa-camera-retro text-cyan-300"></i>
+          <h3 id="lightbox-title" class="font-bold text-sm sm:text-base truncate">Detail Foto Barang</h3>
+        </div>
+        <button onclick="closeLightbox()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="bg-cyan-50/60 p-4 flex items-center justify-center">
+        <img id="lightbox-img" src="file:///C:/Users/Alif/Lestarilog.html" alt="Preview Foto Besar" class="max-h-[65vh] w-auto rounded-2xl shadow-md border border-cyan-200 bg-white object-contain">
+      </div>
+      <div class="px-5 py-3.5 bg-white border-t border-cyan-100 flex items-center justify-between gap-3">
+        <p id="lightbox-caption" class="text-xs text-slate-600 font-medium">Dokumentasi Visual Lestari Logistik</p>
+        <button onclick="closeLightbox()" class="bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold px-4 py-2 rounded-xl">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       JAVASCRIPT LOGIC (AUTH 01-04, PERSISTENT STATE & SYNCHRONIZATION)
+       ========================================================================= -->
+  <script>
+    const STORAGE_KEY = 'LESTARI_LOGISTIK_STATE_V1';
+    const AUTH_KEY = 'LESTARI_LOGISTIK_ACTIVE_USER';
+
+    const ACCOUNTS = {
+      '01': { id: '01', pass: '123456', name: 'Manajer Logistik', dashboardId: 'dashboard-01' },
+      '02': { id: '02', pass: '123456', name: 'Admin Gudang & Kurir', dashboardId: 'dashboard-02' },
+      '03': { id: '03', pass: '123456', name: 'Supplier / Vendor', dashboardId: 'dashboard-03' },
+      '04': { id: '04', pass: '123456', name: 'Unit Pemohon / Penerima', dashboardId: 'dashboard-04' }
+    };
+
+    // Generator Ilustrasi Foto Produk Realistis (Data URI SVG Studio-Grade, 100% Offline & Tajam)
+    function makeProductPhoto(type) {
+      const svgs = {
+        microscope: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+          <defs>
+            <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient>
+            <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f1f5f9"/><stop offset="50%" stop-color="#cbd5e1"/><stop offset="100%" stop-color="#94a3b8"/></linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#bg1)"/>
+          <ellipse cx="205" cy="264" rx="105" ry="14" fill="#cbd5e1" opacity="0.7"/>
+          <path d="M120 250 L285 250 L275 230 L130 230 Z" fill="#1e293b"/>
+          <rect x="135" y="222" width="135" height="10" rx="4" fill="#0B3B8C"/>
+          <path d="M235 225 C265 185, 265 125, 222 92 L204 106 C236 132, 236 178, 212 225 Z" fill="url(#metal)" stroke="#64748b" stroke-width="2"/>
+          <rect x="145" y="165" width="95" height="8" rx="3" fill="#0f172a"/>
+          <rect x="172" y="159" width="40" height="6" rx="2" fill="#38bdf8"/>
+          <circle cx="236" cy="182" r="16" fill="#334155" stroke="#94a3b8" stroke-width="3"/>
+          <circle cx="236" cy="182" r="8" fill="#0ea5e9"/>
+          <rect x="178" y="102" width="32" height="24" rx="4" fill="#334155"/>
+          <rect x="172" y="126" width="10" height="24" rx="2" fill="#94a3b8"/>
+          <rect x="189" y="126" width="10" height="28" rx="2" fill="#0284c7"/>
+          <rect x="206" y="126" width="10" height="22" rx="2" fill="#64748b"/>
+          <g transform="rotate(-28 190 85)">
+            <rect x="176" y="34" width="14" height="52" rx="3" fill="#1e293b"/>
+            <rect x="174" y="26" width="18" height="10" rx="2" fill="#0ea5e9"/>
+            <rect x="196" y="38" width="14" height="48" rx="3" fill="#334155"/>
+            <rect x="194" y="30" width="18" height="10" rx="2" fill="#0ea5e9"/>
+          </g>
+          <rect x="18" y="16" width="96" height="24" rx="6" fill="#0B3B8C"/>
+          <text x="66" y="32" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SKU-001 • LAB</text>
+        </svg>`,
+        printer: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+          <defs>
+            <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient>
+            <linearGradient id="bodyP" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#bg2)"/>
+          <ellipse cx="200" cy="258" rx="115" ry="15" fill="#cbd5e1" opacity="0.75"/>
+          <path d="M148 45 L252 45 L252 115 L148 115 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="162" y1="62" x2="238" y2="62" stroke="#94a3b8" stroke-width="3"/>
+          <line x1="162" y1="74" x2="220" y2="74" stroke="#94a3b8" stroke-width="3"/>
+          <line x1="162" y1="86" x2="232" y2="86" stroke="#0B3B8C" stroke-width="3"/>
+          <rect x="110" y="108" width="180" height="135" rx="20" fill="url(#bodyP)"/>
+          <path d="M110 148 L290 148 L290 162 L110 162 Z" fill="#020617"/>
+          <rect x="138" y="114" width="124" height="8" rx="4" fill="#0ea5e9"/>
+          <circle cx="255" cy="184" r="6" fill="#10b981"/>
+          <circle cx="255" cy="204" r="6" fill="#f59e0b"/>
+          <rect x="135" y="180" width="90" height="28" rx="6" fill="#1e293b" stroke="#475569"/>
+          <text x="180" y="198" font-family="monospace" font-size="11" font-weight="bold" fill="#38bdf8" text-anchor="middle">POS-80MM READY</text>
+          <rect x="18" y="16" width="96" height="24" rx="6" fill="#0B3B8C"/>
+          <text x="66" y="32" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SKU-002 • POS</text>
+        </svg>`,
+        paper: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+          <defs>
+            <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#bg3)"/>
+          <ellipse cx="200" cy="260" rx="135" ry="15" fill="#cbd5e1" opacity="0.75"/>
+          <polygon points="85,120 200,82 315,120 200,158" fill="#e2b47d"/>
+          <polygon points="85,120 200,158 200,248 85,210" fill="#c89355"/>
+          <polygon points="315,120 200,158 200,248 315,210" fill="#b07c40"/>
+          <line x1="142" y1="101" x2="257" y2="139" stroke="#ffffff" stroke-width="5" opacity="0.85"/>
+          <rect x="108" y="152" width="66" height="42" rx="4" fill="#ffffff" transform="skewY(18)"/>
+          <text x="141" y="172" font-family="sans-serif" font-size="11" font-weight="900" fill="#0B3B8C" text-anchor="middle" transform="skewY(18)">HVS A4 80g</text>
+          <text x="141" y="186" font-family="sans-serif" font-size="9" font-weight="bold" fill="#0F9D58" text-anchor="middle" transform="skewY(18)">5 RIM / BOX</text>
+          <rect x="18" y="16" width="96" height="24" rx="6" fill="#0B3B8C"/>
+          <text x="66" y="32" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SKU-003 • ATK</text>
+        </svg>`,
+        scanner: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+          <defs>
+            <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#bg4)"/>
+          <ellipse cx="205" cy="260" rx="95" ry="13" fill="#cbd5e1" opacity="0.75"/>
+          <polygon points="145,105 40,70 40,145" fill="#ef4444" opacity="0.22"/>
+          <line x1="145" y1="105" x2="45" y2="108" stroke="#ef4444" stroke-width="3" stroke-dasharray="6 4"/>
+          <rect x="140" y="232" width="130" height="22" rx="8" fill="#1e293b"/>
+          <path d="M185 232 L175 135 L210 135 L220 232 Z" fill="#334155"/>
+          <path d="M138 78 L242 78 C256 78 264 88 264 102 L264 124 C264 136 254 142 240 142 L138 142 Z" fill="#0f172a"/>
+          <rect x="132" y="76" width="16" height="68" rx="4" fill="#f59e0b"/>
+          <rect x="160" y="92" width="76" height="12" rx="4" fill="#0ea5e9"/>
+          <rect x="18" y="16" width="96" height="24" rx="6" fill="#0B3B8C"/>
+          <text x="66" y="32" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SKU-004 • QR</text>
+        </svg>`,
+        router: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+          <defs>
+            <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#bg5)"/>
+          <ellipse cx="200" cy="252" rx="135" ry="14" fill="#cbd5e1" opacity="0.75"/>
+          <rect x="112" y="55" width="12" height="125" rx="6" fill="#1e293b"/>
+          <rect x="168" y="45" width="12" height="135" rx="6" fill="#0f172a"/>
+          <rect x="222" y="45" width="12" height="135" rx="6" fill="#0f172a"/>
+          <rect x="276" y="55" width="12" height="125" rx="6" fill="#1e293b"/>
+          <rect x="85" y="172" width="230" height="64" rx="14" fill="#0f172a"/>
+          <rect x="85" y="172" width="230" height="16" rx="8" fill="#334155"/>
+          <circle cx="122" cy="208" r="5" fill="#10b981"/>
+          <circle cx="144" cy="208" r="5" fill="#10b981"/>
+          <circle cx="166" cy="208" r="5" fill="#38bdf8"/>
+          <circle cx="188" cy="208" r="5" fill="#38bdf8"/>
+          <rect x="220" y="200" width="74" height="16" rx="4" fill="#1e293b"/>
+          <text x="257" y="211" font-family="sans-serif" font-size="9" font-weight="bold" fill="#38bdf8" text-anchor="middle">WI-FI 6 PRO</text>
+          <rect x="18" y="16" width="96" height="24" rx="6" fill="#0B3B8C"/>
+          <text x="66" y="32" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SKU-005 • NET</text>
+        </svg>`,
+        testtubes: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+          <defs>
+            <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#bg6)"/>
+          <ellipse cx="200" cy="256" rx="130" ry="14" fill="#cbd5e1" opacity="0.75"/>
+          <rect x="90" y="226" width="220" height="18" rx="5" fill="#0284c7"/>
+          <rect x="90" y="116" width="220" height="12" rx="4" fill="#0369a1"/>
+          <rect x="102" y="116" width="10" height="120" fill="#0369a1"/>
+          <rect x="288" y="116" width="10" height="120" fill="#0369a1"/>
+          <g>
+            <rect x="130" y="75" width="24" height="145" rx="12" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"/>
+            <rect x="133" y="145" width="18" height="72" rx="9" fill="#10b981"/>
+            <rect x="172" y="75" width="24" height="145" rx="12" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"/>
+            <rect x="175" y="132" width="18" height="85" rx="9" fill="#0ea5e9"/>
+            <rect x="214" y="75" width="24" height="145" rx="12" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"/>
+            <rect x="217" y="152" width="18" height="65" rx="9" fill="#f59e0b"/>
+            <rect x="256" y="75" width="24" height="145" rx="12" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"/>
+            <rect x="259" y="138" width="18" height="79" rx="9" fill="#6366f1"/>
+          </g>
+          <rect x="18" y="16" width="96" height="24" rx="6" fill="#0B3B8C"/>
+          <text x="66" y="32" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SKU-006 • LAB</text>
+        </svg>`,
+        incident_printer: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+          <rect width="600" height="340" fill="#1e293b"/>
+          <rect x="24" y="24" width="264" height="292" rx="16" fill="#334155" stroke="#ef4444" stroke-width="3"/>
+          <rect x="85" y="125" width="142" height="115" rx="16" fill="#0f172a"/>
+          <path d="M125 125 L148 165 L136 185 L162 215" stroke="#ef4444" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <rect x="38" y="38" width="140" height="26" rx="6" fill="#dc2626"/>
+          <text x="108" y="55" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1 UNIT CASING PECAH</text>
+          <text x="156" y="280" font-family="sans-serif" font-size="12" font-weight="bold" fill="#fca5a5" text-anchor="middle">Foto Bukti Kerusakan Fisik</text>
+          <rect x="312" y="24" width="264" height="292" rx="16" fill="#334155" stroke="#f59e0b" stroke-width="3"/>
+          <rect x="372" y="120" width="144" height="120" rx="14" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="10 8"/>
+          <text x="444" y="185" font-family="sans-serif" font-size="22" font-weight="900" fill="#fbbf24" text-anchor="middle">-1 DUS</text>
+          <rect x="326" y="38" width="152" height="26" rx="6" fill="#d97706"/>
+          <text x="402" y="55" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1 DUS HILANG TRANSIT</text>
+          <text x="444" y="280" font-family="sans-serif" font-size="12" font-weight="bold" fill="#fde68a" text-anchor="middle">Selisih Qty Saat e-POD</text>
+        </svg>`,
+        incident_generic: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+          <rect width="600" height="340" fill="#1e293b"/>
+          <rect x="40" y="32" width="520" height="276" rx="18" fill="#334155" stroke="#ef4444" stroke-width="3"/>
+          <polygon points="210,145 300,115 390,145 300,175" fill="#d97706"/>
+          <polygon points="210,145 300,175 300,245 210,215" fill="#b45309"/>
+          <polygon points="390,145 300,175 300,245 390,215" fill="#92400e"/>
+          <path d="M265 150 L292 185 L278 205 L312 232" stroke="#ef4444" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <rect x="60" y="48" width="210" height="28" rx="6" fill="#dc2626"/>
+          <text x="165" y="66" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">DOKUMENTASI BUKTI INSIDEN</text>
+          <text x="300" y="282" font-family="sans-serif" font-size="13" font-weight="bold" fill="#fca5a5" text-anchor="middle">Kemasan Penyok & Kerusakan Terverifikasi Foto</text>
+        </svg>`
+      };
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svgs[type] || svgs.microscope);
+    }
+
+    const PRODUCT_PHOTOS = {
+      'SKU-001': makeProductPhoto('microscope'),
+      'SKU-002': makeProductPhoto('printer'),
+      'SKU-003': makeProductPhoto('paper'),
+      'SKU-004': makeProductPhoto('scanner'),
+      'SKU-005': makeProductPhoto('router'),
+      'SKU-006': makeProductPhoto('testtubes')
+    };
+
+    function getItemPhoto(sku) {
+      return PRODUCT_PHOTOS[sku] || PRODUCT_PHOTOS['SKU-001'];
+    }
+
+    const INITIAL_INVENTORY = [
+      {
+        sku: 'SKU-001',
+        name: 'Mikroskop Digital Binokuler HD',
+        category: 'Peralatan Laboratorium',
+        unitPrice: 4500000,
+        good_stock: 15,
+        reserved_stock: 10,
+        quarantine_stock: 0,
+        lost_stock: 0
+      },
+      {
+        sku: 'SKU-002',
+        name: 'Printer Thermal Kasir 80mm',
+        category: 'Perangkat Kasir & IT',
+        unitPrice: 1250000,
+        good_stock: 18,
+        reserved_stock: 0,
+        quarantine_stock: 1,
+        lost_stock: 1
+      },
+      {
+        sku: 'SKU-003',
+        name: 'Kertas HVS A4 80gr 1 Box',
+        category: 'Alat Tulis & Operasional',
+        unitPrice: 265000,
+        good_stock: 42,
+        reserved_stock: 0,
+        quarantine_stock: 0,
+        lost_stock: 0
+      },
+      {
+        sku: 'SKU-004',
+        name: 'Barcode Scanner Wireless 2D',
+        category: 'Perangkat Gudang',
+        unitPrice: 850000,
+        good_stock: 30,
+        reserved_stock: 0,
+        quarantine_stock: 0,
+        lost_stock: 0
+      },
+      {
+        sku: 'SKU-005',
+        name: 'Router Wi-Fi 6 Enterprise',
+        category: 'Infrastruktur Jaringan',
+        unitPrice: 2100000,
+        good_stock: 18,
+        reserved_stock: 4,
+        quarantine_stock: 0,
+        lost_stock: 0
+      },
+      {
+        sku: 'SKU-006',
+        name: 'Tabung Reaksi Kaca Borosilikat Set',
+        category: 'Peralatan Laboratorium',
+        unitPrice: 480000,
+        good_stock: 25,
+        reserved_stock: 0,
+        quarantine_stock: 0,
+        lost_stock: 0
+      }
+    ];
+
+    const INITIAL_FLOW_CARDS = [
+      {
+        no_mr: 'MR-2026-201',
+        no_do: 'DO-2026-201',
+        qr_code: 'QR-PKG-2026-0201',
+        unit: 'Unit Laboratorium',
+        pemohon: 'Dr. Budi Santoso (Ka. Lab)',
+        sku: 'SKU-001',
+        item_name: 'Mikroskop Digital Binokuler HD',
+        qty: 10,
+        status_card: 'SIAP_KIRIM',
+        flag_insiden: false,
+        pic_terakhir: 'Admin Gudang (Rizky Pratama)',
+        notes: 'Pengadaan praktikum semester genap. Wajib QC optik sebelum kirim.',
+        created_at: '2026-12-08 08:30',
+        coc_logs: [
+          {
+            step: '1. Permintaan Terverifikasi & Stok Dikunci',
+            pic: 'Sistem Gudang Pusat',
+            timestamp: '2026-12-08 08:31',
+            status: 'TERVERIFIKASI (10 unit dikunci)',
+            photo_label: 'Label QR Paket Dibuat'
+          },
+          {
+            step: '2. Pemeriksaan Kualitas (QC) & Foto Pre-Pack',
+            pic: 'Admin Gudang (Rizky Pratama)',
+            timestamp: '2026-12-08 09:15',
+            status: 'UTUH (10/10)',
+            photo_label: 'Foto Segel Box & Busa Pelindung Utuh'
+          }
+        ]
+      },
+      {
+        no_mr: 'MR-2026-203',
+        no_do: 'DO-2026-203',
+        qr_code: 'QR-PKG-2026-0203',
+        unit: 'Unit IT & Infrastruktur',
+        pemohon: 'Andi Kurniawan (Network Eng.)',
+        sku: 'SKU-005',
+        item_name: 'Router Wi-Fi 6 Enterprise',
+        qty: 4,
+        status_card: 'DIKIRIM',
+        flag_insiden: false,
+        pic_terakhir: 'Kurir Armada (Dimas Saputra - ARM-04)',
+        notes: 'Pemasangan access point gedung baru lantai 3.',
+        created_at: '2026-12-08 10:15',
+        coc_logs: [
+          {
+            step: '1. Permintaan Terverifikasi & Stok Dikunci',
+            pic: 'Andi Kurniawan',
+            timestamp: '2026-12-08 10:16',
+            status: 'TERVERIFIKASI (4 unit dikunci)',
+            photo_label: 'Label QR Paket Tercetak'
+          },
+          {
+            step: '2. QC Pre-Pack Gudang Pusat',
+            pic: 'Admin Gudang (Rizky Pratama)',
+            timestamp: '2026-12-08 10:45',
+            status: 'UTUH (4/4)',
+            photo_label: 'Foto Kondisi Box & Segel Utuh'
+          },
+          {
+            step: '3. Serah Terima Estafet Gudang ke Kurir',
+            pic: 'Kurir Armada (Dimas Saputra - ARM-04)',
+            timestamp: '2026-12-08 11:10',
+            status: 'UTUH (4/4) — DALAM PENGIRIMAN',
+            photo_label: 'Scan QR Serah Terima Armada'
+          }
+        ]
+      },
+      {
+        no_mr: 'MR-2026-202',
+        no_do: 'DO-2026-202',
+        qr_code: 'QR-PKG-2026-0202',
+        unit: 'Unit Kasir Cabang',
+        pemohon: 'Siti Aminah (Koord. Kasir)',
+        sku: 'SKU-002',
+        item_name: 'Printer Thermal Kasir 80mm',
+        qty: 5,
+        status_card: 'INSIDEN_BAP',
+        flag_insiden: true,
+        no_bap: 'BAP-2026-014',
+        pic_terakhir: 'Kurir Armada (Dimas Saputra - ARM-04)',
+        notes: 'Ditemukan 1 unit casing pecah & 1 dus hilang saat verifikasi e-POD tujuan.',
+        created_at: '2026-12-08 09:00',
+        coc_logs: [
+          {
+            step: '1. QC Pre-Pack Gudang Pusat',
+            pic: 'Admin Gudang (Rizky Pratama)',
+            timestamp: '2026-12-08 09:20',
+            status: 'UTUH (5/5)',
+            photo_label: 'Foto 5 Dus Printer Thermal Tersegel'
+          },
+          {
+            step: '2. Serah Terima Gudang ke Kurir Armada',
+            pic: 'Kurir Armada (Dimas Saputra - ARM-04)',
+            timestamp: '2026-12-08 10:05',
+            status: 'UTUH (5/5)',
+            photo_label: 'Scan QR Serah Terima Muat Armada'
+          },
+          {
+            step: '3. Verifikasi Penerimaan e-POD (Insiden Dilaporkan)',
+            pic: 'Siti Aminah (Unit Kasir Cabang)',
+            timestamp: '2026-12-08 13:40',
+            status: 'SELISIH & RUSAK (3 Utuh, 1 Rusak, 1 Hilang)',
+            photo_label: 'Foto Bukti Casing Printer Pecah & Selisih Dus'
+          }
+        ]
+      }
+    ];
+
+    const INITIAL_BAPS = [
+      {
+        no_bap: 'BAP-2026-014',
+        no_mr: 'MR-2026-202',
+        no_do: 'DO-2026-202',
+        sku: 'SKU-002',
+        item_name: 'Printer Thermal Kasir 80mm',
+        unit_pemohon: 'Unit Kasir Cabang',
+        vendor_name: 'CV TechPrint Indonesia',
+        jenis_insiden: 'Rusak Saat Transit & Hilang',
+        qty_utuh: 3,
+        qty_rusak: 1,
+        qty_hilang: 1,
+        nilai_kerugian: 2500000,
+        pic_terakhir: 'Kurir Armada (Dimas Saputra - ARM-04)',
+        kronologi: 'Scan pre-packing gudang menunjukkan 5 unit utuh. Saat e-POD di Unit Kasir Cabang, 1 unit pecah akibat benturan dan 1 dus tidak ditemukan.',
+        foto_bukti: makeProductPhoto('incident_printer'),
+        status_approval: 'PENDING_MANAGER',
+        keputusan: null,
+        catatan_manajer: '',
+        vendor_confirmed: false,
+        created_at: '2026-12-08 13:41'
+      }
+    ];
+
+    const INITIAL_VENDOR_POS = [
+      {
+        no_po: 'PO-2026-088',
+        vendor: 'PT Nusantara Medika & Lab',
+        sku: 'SKU-001',
+        item_name: 'Mikroskop Digital Binokuler HD',
+        qty: 5,
+        ref_doc: 'Restock Rutin Gudang Pusat',
+        status: 'MENUNGGU_PENGIRIMAN_VENDOR',
+        created_at: '2026-12-08 09:00'
+      }
+    ];
+
+    const INITIAL_AUDIT_LOGS = [
+      { time: '13:41', actor: 'Unit Kasir (ID 04)', desc: 'Melaporkan selisih & kerusakan pada MR-2026-202. Tiket BAP-2026-014 diterbitkan ke Manajer Logistik.' },
+      { time: '11:10', actor: 'Kurir Armada (ID 02)', desc: 'Memindai serah terima DO-2026-203 (4 unit Router Wi-Fi 6 Enterprise utuh dalam perjalanan).' },
+      { time: '09:15', actor: 'Admin Gudang (ID 02)', desc: 'Menyelesaikan QC Pre-Pack & foto kondisi awal untuk MR-2026-201 (10 unit Mikroskop Digital).' }
+    ];
+
+    let state = loadState();
+    let currentUser = localStorage.getItem(AUTH_KEY) || null;
+    let stockChartInstance = null;
+    let sigCanvas = null;
+    let sigCtx = null;
+    let isDrawing = false;
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) return JSON.parse(saved);
+      } catch (err) {}
+      return {
+        inventory: JSON.parse(JSON.stringify(INITIAL_INVENTORY)),
+        cards: JSON.parse(JSON.stringify(INITIAL_FLOW_CARDS)),
+        baps: JSON.parse(JSON.stringify(INITIAL_BAPS)),
+        vendorPOs: JSON.parse(JSON.stringify(INITIAL_VENDOR_POS)),
+        auditLogs: JSON.parse(JSON.stringify(INITIAL_AUDIT_LOGS))
+      };
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {}
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initSignaturePad();
+      if (currentUser && ACCOUNTS[currentUser]) {
+        showDashboardForUser(currentUser, false);
+      } else {
+        showLoginScreen();
+      }
+    });
+
+    // =========================================================================
+    // AUTHENTICATION HANDLERS (ID: 01, 02, 03, 04 | SANDI: 123456)
+    // =========================================================================
+    function quickFillLogin(id) {
+      document.getElementById('login-id').value = id;
+      document.getElementById('login-password').value = '123456';
+      loginWithCredentials(id, '123456');
+    }
+
+    function togglePasswordVisibility() {
+      const input = document.getElementById('login-password');
+      const icon = document.getElementById('pwd-eye-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.classList.remove('fa-eye');
+        icon.classList.add('fa-eye-slash');
+      } else {
+        input.type = 'password';
+        icon.classList.remove('fa-eye-slash');
+        icon.classList.add('fa-eye');
+      }
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const id = document.getElementById('login-id').value.trim();
+      const pass = document.getElementById('login-password').value.trim();
+      loginWithCredentials(id, pass);
+    }
+
+    function loginWithCredentials(id, pass) {
+      const account = ACCOUNTS[id];
+      if (!account || account.pass !== pass) {
+        showToast('ID Pengguna atau Kata Sandi salah. Silakan periksa kembali dan coba lagi.', 'error');
+        return;
+      }
+
+      currentUser = id;
+      localStorage.setItem(AUTH_KEY, id);
+      showDashboardForUser(id, true);
+    }
+
+    function showDashboardForUser(id, notify = true) {
+      const account = ACCOUNTS[id];
+      const loginScreen = document.getElementById('login-screen');
+      if (loginScreen) loginScreen.classList.add('hidden');
+
+      ['dashboard-01', 'dashboard-02', 'dashboard-03', 'dashboard-04'].forEach(dashId => {
+        const el = document.getElementById(dashId);
+        if (!el) return;
+        if (dashId === account.dashboardId) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+
+      renderAll();
+      if (notify) {
+        showToast(`Selamat datang, ${account.name} (ID ${account.id})!`, 'success');
+      }
+    }
+
+    function logoutUser() {
+      currentUser = null;
+      localStorage.removeItem(AUTH_KEY);
+      showLoginScreen();
+      showToast('Anda telah keluar. Silakan masuk dengan ID akun lainnya.', 'info');
+    }
+
+    function showLoginScreen() {
+      ['dashboard-01', 'dashboard-02', 'dashboard-03', 'dashboard-04'].forEach(dashId => {
+        const el = document.getElementById(dashId);
+        if (el) el.classList.add('hidden');
+      });
+      const loginScreen = document.getElementById('login-screen');
+      if (loginScreen) loginScreen.classList.remove('hidden');
+      document.getElementById('login-id').value = '';
+      document.getElementById('login-password').value = '';
+    }
+
+    function resetDemoData() {
+      state = {
+        inventory: JSON.parse(JSON.stringify(INITIAL_INVENTORY)),
+        cards: JSON.parse(JSON.stringify(INITIAL_FLOW_CARDS)),
+        baps: JSON.parse(JSON.stringify(INITIAL_BAPS)),
+        vendorPOs: JSON.parse(JSON.stringify(INITIAL_VENDOR_POS)),
+        auditLogs: JSON.parse(JSON.stringify(INITIAL_AUDIT_LOGS))
+      };
+      saveState();
+      showToast('Seluruh data simulasi berhasil diatur ulang ke skenario awal.', 'info');
+      if (currentUser) renderAll();
+    }
+
+    // =========================================================================
+    // DIGITAL SIGNATURE PAD INITIALIZATION
+    // =========================================================================
+    function initSignaturePad() {
+      sigCanvas = document.getElementById('signature-pad');
+      if (!sigCanvas) return;
+      sigCtx = sigCanvas.getContext('2d');
+
+      const getPos = (e) => {
+        const rect = sigCanvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return {
+          x: (clientX - rect.left) * (sigCanvas.width / rect.width),
+          y: (clientY - rect.top) * (sigCanvas.height / rect.height)
+        };
+      };
+
+      const startDraw = (e) => {
+        isDrawing = true;
+        const pos = getPos(e);
+        sigCtx.beginPath();
+        sigCtx.moveTo(pos.x, pos.y);
+      };
+
+      const draw = (e) => {
+        if (!isDrawing) return;
+        e.preventDefault();
+        const pos = getPos(e);
+        sigCtx.lineWidth = 2.5;
+        sigCtx.lineCap = 'round';
+        sigCtx.strokeStyle = '#0B3B8C';
+        sigCtx.lineTo(pos.x, pos.y);
+        sigCtx.stroke();
+      };
+
+      const stopDraw = () => { isDrawing = false; };
+
+      sigCanvas.addEventListener('mousedown', startDraw);
+      sigCanvas.addEventListener('mousemove', draw);
+      window.addEventListener('mouseup', stopDraw);
+
+      sigCanvas.addEventListener('touchstart', startDraw, { passive: false });
+      sigCanvas.addEventListener('touchmove', draw, { passive: false });
+      sigCanvas.addEventListener('touchend', stopDraw);
+    }
+
+    function clearSignaturePad() {
+      if (!sigCanvas || !sigCtx) return;
+      sigCtx.clearRect(0, 0, sigCanvas.width, sigCanvas.height);
+    }
+
+    // =========================================================================
+    // MASTER RENDERER
+    // =========================================================================
+    function renderAll() {
+      saveState();
+      populateSkuDropdowns();
+      renderDashboard01();
+      renderDashboard02();
+      renderDashboard03();
+      renderDashboard04();
+    }
+
+    // =========================================================================
+    // RENDER DASHBOARD 01: MANAJER LOGISTIK
+    // =========================================================================
+    function renderDashboard01() {
+      let totalGood = 0, totalReserved = 0, totalQuarantine = 0, totalLost = 0, totalLossValue = 0, totalAssetValue = 0;
+
+      state.inventory.forEach(item => {
+        totalGood += item.good_stock;
+        totalReserved += item.reserved_stock;
+        totalQuarantine += item.quarantine_stock;
+        totalLost += item.lost_stock;
+        totalAssetValue += item.good_stock * item.unitPrice;
+        totalLossValue += (item.quarantine_stock + item.lost_stock) * item.unitPrice;
+      });
+
+      const grandTotal = totalGood + totalReserved + totalQuarantine + totalLost;
+      const incidentTotal = totalQuarantine + totalLost;
+      const rate = grandTotal > 0 ? ((incidentTotal / grandTotal) * 100).toFixed(1) : '0.0';
+
+      document.getElementById('kpi-sku').textContent = state.inventory.length;
+      document.getElementById('kpi-good').textContent = totalGood;
+      document.getElementById('kpi-reserved').textContent = totalReserved;
+      document.getElementById('kpi-quarantine').textContent = totalQuarantine;
+      document.getElementById('kpi-lost').textContent = totalLost;
+      document.getElementById('kpi-rate').textContent = `${rate}%`;
+      document.getElementById('kpi-asset-value').textContent = formatRupiah(totalAssetValue);
+      document.getElementById('kpi-loss-value').textContent = formatRupiah(totalLossValue);
+
+      const pendingCount = state.baps.filter(b => b.status_approval === 'PENDING_MANAGER').length;
+      const pendingBadge = document.getElementById('mgr-pending-badge');
+      pendingBadge.textContent = `${pendingCount} Menunggu Keputusan`;
+      pendingBadge.className = pendingCount > 0
+        ? 'text-xs font-bold bg-rose-100 text-rose-700 px-3 py-1 rounded-full'
+        : 'text-xs font-bold bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full';
+
+      renderBapCenter();
+      renderManagerInventoryTable(grandTotal);
+      renderManagerShipmentsTable();
+      renderAuditLogs();
+      if (currentUser === '01') {
+        renderChart();
+      }
+    }
+
+    function renderManagerInventoryTable(grandTotalUnits) {
+      const tbody = document.getElementById('mgr-inventory-table');
+      const unitBadge = document.getElementById('mgr-total-unit-badge');
+      if (unitBadge) unitBadge.textContent = `${grandTotalUnits} Total Unit Fisik`;
+      if (!tbody) return;
+
+      tbody.innerHTML = '';
+      state.inventory.forEach(item => {
+        const assetValue = item.good_stock * item.unitPrice;
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-indigo-50/40 transition';
+        tr.innerHTML = `
+          <td class="py-3 px-3">
+            <div class="flex items-center gap-3">
+              <img onclick="openLightbox('${getItemPhoto(item.sku)}', '${item.name} (${item.sku})', 'Kategori: ${item.category} • Harga Satuan: ${formatRupiah(item.unitPrice)}')" src="${getItemPhoto(item.sku)}" alt="${item.name}" class="w-12 h-12 rounded-xl object-cover border border-slate-200 bg-white cursor-pointer hover:scale-105 transition flex-shrink-0" />
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-[11px] font-bold text-indigo-800">${item.sku}</span>
+                  <span class="text-[10px] text-slate-500 bg-slate-100 px-2 py-0.5 rounded">${item.category}</span>
+                </div>
+                <div class="font-bold text-slate-900 mt-0.5">${item.name}</div>
+              </div>
+            </div>
+          </td>
+          <td class="py-3 px-3 text-right font-semibold text-slate-700">${formatRupiah(item.unitPrice)}</td>
+          <td class="py-3 px-3 text-center"><span class="font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">${item.good_stock}</span></td>
+          <td class="py-3 px-3 text-center"><span class="font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg">${item.reserved_stock}</span></td>
+          <td class="py-3 px-3 text-center"><span class="font-bold ${item.quarantine_stock > 0 ? 'text-amber-800 bg-amber-100' : 'text-slate-400'} px-2.5 py-1 rounded-lg">${item.quarantine_stock}</span></td>
+          <td class="py-3 px-3 text-center"><span class="font-bold ${item.lost_stock > 0 ? 'text-rose-700 bg-rose-100' : 'text-slate-400'} px-2.5 py-1 rounded-lg">${item.lost_stock}</span></td>
+          <td class="py-3 px-3 text-right font-extrabold text-indigo-900">${formatRupiah(assetValue)}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderManagerShipmentsTable() {
+      const tbody = document.getElementById('mgr-shipments-table');
+      const countBadge = document.getElementById('mgr-mr-count-badge');
+      if (countBadge) countBadge.textContent = `${state.cards.length} Transaksi`;
+      if (!tbody) return;
+
+      const statusLabels = {
+        TERVERIFIKASI: { text: 'Menunggu QC Gudang', cls: 'bg-slate-100 text-slate-700' },
+        SIAP_KIRIM: { text: 'Siap Diserahkan Kurir', cls: 'bg-sky-100 text-sky-800' },
+        DIKIRIM: { text: 'Dalam Perjalanan Kurir', cls: 'bg-amber-100 text-amber-800' },
+        DITERIMA: { text: 'Tiba (Menunggu e-POD)', cls: 'bg-indigo-100 text-indigo-800' },
+        SELESAI: { text: 'Selesai (BAST Terbit)', cls: 'bg-emerald-100 text-emerald-800' },
+        INSIDEN_BAP: { text: 'Insiden Dilaporkan (BAP)', cls: 'bg-rose-100 text-rose-800' }
+      };
+
+      tbody.innerHTML = '';
+      state.cards.forEach(card => {
+        const st = statusLabels[card.status_card] || statusLabels.TERVERIFIKASI;
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-slate-50 transition';
+        tr.innerHTML = `
+          <td class="py-3 px-3">
+            <div class="font-extrabold text-slate-900">${card.no_mr}</div>
+            <div class="text-[11px] text-slate-500">${card.no_do} • ${card.qr_code}</div>
+          </td>
+          <td class="py-3 px-3">
+            <div class="font-bold text-slate-800">${card.unit}</div>
+            <div class="text-[11px] text-slate-500">${card.pemohon}</div>
+          </td>
+          <td class="py-3 px-3">
+            <div class="flex items-center gap-2.5">
+              <img onclick="openLightbox('${getItemPhoto(card.sku)}', '${card.item_name} (${card.sku})', '${card.no_mr} — ${card.qty} Unit')" src="${getItemPhoto(card.sku)}" alt="${card.item_name}" class="w-10 h-10 rounded-lg object-cover border border-slate-200 bg-white cursor-pointer flex-shrink-0" />
+              <div>
+                <div class="font-bold text-slate-900">${card.item_name}</div>
+                <div class="text-[11px] text-indigo-700 font-semibold">${card.qty} Unit (${card.sku})</div>
+              </div>
+            </div>
+          </td>
+          <td class="py-3 px-3 text-xs font-semibold text-slate-700">${card.pic_terakhir}</td>
+          <td class="py-3 px-3">
+            <span class="text-[11px] font-bold px-2.5 py-1 rounded-full ${st.cls}">${st.text}</span>
+          </td>
+          <td class="py-3 px-3 text-right">
+            <button onclick="openHandoverModal('${card.no_mr}', 'VIEW_ONLY')" class="bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1.5 rounded-lg transition">
+              <i class="fa-solid fa-route mr-1"></i>Audit (${card.coc_logs.length})
+            </button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderBapCenter() {
+      const container = document.getElementById('bap-list-container');
+      if (!container) return;
+      container.innerHTML = '';
+
+      if (state.baps.length === 0) {
+        container.innerHTML = `<div class="p-6 text-center text-xs text-slate-400 border-2 border-dashed border-slate-200 rounded-xl">Tidak ada Berita Acara Pemeriksaan (BAP) insiden saat ini.</div>`;
+        return;
+      }
+
+      state.baps.forEach(bap => {
+        const isPending = bap.status_approval === 'PENDING_MANAGER';
+        const card = document.createElement('div');
+        card.className = `rounded-2xl border-2 ${isPending ? 'border-rose-300 bg-rose-50/20' : 'border-emerald-300 bg-emerald-50/20'} p-4 sm:p-5 space-y-4`;
+
+        const decisionMap = {
+          RETUR_SUPPLIER: 'Retur Barang Rusak ke Supplier (ID 03)',
+          WRITE_OFF: 'Penghapusan Buku (Write-Off Kerugian)',
+          WRITE_OFF_AND_REORDER: 'Write-Off + Kirim Pengganti Otomatis'
+        };
+
+        const actionSection = isPending
+          ? `
+            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+                <i class="fa-solid fa-gavel text-indigo-700 mr-1"></i> Keputusan Persetujuan Manajer Logistik:
+              </label>
+              <input type="text" id="mgr-note-${bap.no_bap}" placeholder="Tambahkan catatan instruksi manajer (opsional)..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs bg-white focus:ring-2 focus:ring-indigo-600 outline-none" />
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <button onclick="approveBap('${bap.no_bap}', 'RETUR_SUPPLIER')" class="bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold py-2.5 px-3 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-rotate-left"></i> 1. Retur ke Supplier (ID 03)
+                </button>
+                <button onclick="approveBap('${bap.no_bap}', 'WRITE_OFF')" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold py-2.5 px-3 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-file-circle-xmark"></i> 2. Write-Off Kerugian
+                </button>
+                <button onclick="approveBap('${bap.no_bap}', 'WRITE_OFF_AND_REORDER')" class="bg-indigo-700 hover:bg-indigo-800 text-white text-xs font-bold py-2.5 px-3 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-truck-fast"></i> 3. Write-Off + Kirim Pengganti
+                </button>
+              </div>
+            </div>
+          `
+          : `
+            <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="space-y-1">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white">
+                  <i class="fa-solid fa-circle-check"></i> DISETUJUI: ${decisionMap[bap.keputusan] || bap.keputusan}
+                </span>
+                <p class="text-xs text-emerald-900 font-medium">Catatan Manajer: ${bap.catatan_manajer}</p>
+              </div>
+              <span class="text-xs font-bold text-emerald-800 bg-white px-3 py-1 rounded-lg border border-emerald-200">Tersinkron ke Gudang & Vendor</span>
+            </div>
+          `;
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/80 pb-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-extrabold px-3 py-1 rounded-lg bg-rose-600 text-white">${bap.no_bap}</span>
+              <span class="text-xs font-bold text-slate-700 bg-white px-2.5 py-1 rounded-lg border border-slate-200">Ref: ${bap.no_mr} / ${bap.no_do}</span>
+              <span class="text-xs font-bold text-rose-700 bg-rose-100 px-2.5 py-1 rounded-lg">${bap.jenis_insiden}</span>
+            </div>
+            <span class="text-xs text-slate-500 font-medium"><i class="fa-regular fa-clock mr-1"></i>${bap.created_at}</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+            <div class="lg:col-span-5 grid grid-cols-3 gap-2">
+              <div class="col-span-1 space-y-1">
+                <img onclick="openLightbox('${getItemPhoto(bap.sku)}', '${bap.item_name} (${bap.sku})', 'Foto Referensi Standar Produk Utuh')" src="${getItemPhoto(bap.sku)}" alt="Standar Barang" class="w-full h-36 object-cover rounded-xl border border-slate-200 bg-white cursor-pointer hover:opacity-95" />
+                <span class="block text-[10px] text-center font-semibold text-slate-500">Standar Utuh</span>
+              </div>
+              <div class="col-span-2 space-y-1">
+                <img onclick="openLightbox('${bap.foto_bukti}', 'Bukti Fisik ${bap.no_bap}', '${bap.kronologi}')" src="${bap.foto_bukti}" alt="Bukti Kerusakan" class="w-full h-36 object-cover rounded-xl border border-rose-300 cursor-pointer hover:opacity-95" />
+                <span class="block text-[10px] text-center font-semibold text-rose-700">Foto Bukti Insiden (Klik Perbesar)</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-2.5">
+              <div>
+                <h3 class="text-base font-extrabold text-slate-900">${bap.item_name} (${bap.sku})</h3>
+                <p class="text-xs text-slate-600">Unit Terdampak: <strong>${bap.unit_pemohon}</strong> • PIC Scan QR Terakhir: <strong class="text-rose-700">${bap.pic_terakhir}</strong></p>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2 text-center">
+                  <span class="block text-[10px] font-bold text-emerald-700 uppercase">Utuh</span>
+                  <strong class="text-sm font-extrabold text-emerald-900">${bap.qty_utuh} unit</strong>
+                </div>
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-2 text-center">
+                  <span class="block text-[10px] font-bold text-amber-800 uppercase">Rusak</span>
+                  <strong class="text-sm font-extrabold text-amber-900">${bap.qty_rusak} unit</strong>
+                </div>
+                <div class="bg-rose-50 border border-rose-200 rounded-xl p-2 text-center">
+                  <span class="block text-[10px] font-bold text-rose-700 uppercase">Hilang</span>
+                  <strong class="text-sm font-extrabold text-rose-900">${bap.qty_hilang} unit</strong>
+                </div>
+                <div class="bg-slate-900 text-white rounded-xl p-2 text-center">
+                  <span class="block text-[10px] font-bold text-slate-300 uppercase">Kerugian</span>
+                  <strong class="text-xs sm:text-sm font-extrabold text-rose-300">${formatRupiah(bap.nilai_kerugian)}</strong>
+                </div>
+              </div>
+
+              <p class="text-xs text-slate-700 bg-white p-3 rounded-xl border border-slate-200">
+                <strong>Kronologi:</strong> ${bap.kronologi}
+              </p>
+            </div>
+          </div>
+
+          ${actionSection}
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function approveBap(noBap, decision) {
+      const bap = state.baps.find(b => b.no_bap === noBap);
+      if (!bap || bap.status_approval === 'APPROVED') return;
+
+      const noteInput = document.getElementById(`mgr-note-${noBap}`);
+      const mgrNote = noteInput ? noteInput.value.trim() : '';
+      const item = state.inventory.find(i => i.sku === bap.sku);
+
+      bap.status_approval = 'APPROVED';
+      bap.keputusan = decision;
+      bap.catatan_manajer = mgrNote || 'Disetujui sesuai hasil audit bukti foto dan riwayat scan QR berantai.';
+
+      if (item) {
+        if (decision === 'RETUR_SUPPLIER') {
+          item.quarantine_stock = Math.max(0, item.quarantine_stock - bap.qty_rusak);
+        } else if (decision === 'WRITE_OFF') {
+          item.quarantine_stock = Math.max(0, item.quarantine_stock - bap.qty_rusak);
+          item.lost_stock = Math.max(0, item.lost_stock - bap.qty_hilang);
+        } else if (decision === 'WRITE_OFF_AND_REORDER') {
+          item.quarantine_stock = Math.max(0, item.quarantine_stock - bap.qty_rusak);
+          item.lost_stock = Math.max(0, item.lost_stock - bap.qty_hilang);
+
+          const totalNeed = (bap.qty_rusak || 0) + (bap.qty_hilang || 0);
+          if (totalNeed > 0) {
+            if (item.good_stock >= totalNeed) {
+              item.good_stock -= totalNeed;
+              item.reserved_stock += totalNeed;
+              const newSeq = 201 + state.cards.length;
+              state.cards.unshift({
+                no_mr: `MR-2026-${newSeq}-RPL`,
+                no_do: `DO-2026-${newSeq}`,
+                qr_code: `QR-PKG-2026-0${newSeq}`,
+                unit: bap.unit_pemohon,
+                pemohon: `Pengganti Otomatis (${bap.no_bap})`,
+                sku: item.sku,
+                item_name: item.name,
+                qty: totalNeed,
+                status_card: 'TERVERIFIKASI',
+                flag_insiden: false,
+                pic_terakhir: 'Admin Gudang Pusat',
+                notes: `Pengiriman pengganti otomatis atas persetujuan ${bap.no_bap}.`,
+                created_at: getTimestamp(),
+                coc_logs: [
+                  {
+                    step: '1. Tiket Pengiriman Pengganti Otomatis Terbit',
+                    pic: 'Manajer Logistik (ID 01)',
+                    timestamp: getTimestamp(),
+                    status: `TERVERIFIKASI (${totalNeed} unit dikunci)`,
+                    photo_label: 'Referensi Persetujuan BAP Manajer'
+                  }
+                ]
+              });
+            } else {
+              const poNo = `PO-2026-${Math.floor(100 + Math.random() * 899)}`;
+              state.vendorPOs.unshift({
+                no_po: poNo,
+                vendor: bap.vendor_name || 'Mitra Supplier Terdaftar',
+                sku: item.sku,
+                item_name: item.name,
+                qty: totalNeed,
+                ref_doc: `Pengganti ${bap.no_bap}`,
+                status: 'MENUNGGU_PENGIRIMAN_VENDOR',
+                created_at: getTimestamp()
+              });
+            }
+          }
+        }
+      }
+
+      const origCard = state.cards.find(c => c.no_mr === bap.no_mr);
+      if (origCard) {
+        origCard.status_card = 'SELESAI';
+        origCard.coc_logs.push({
+          step: `4. Keputusan Akhir Manajer Logistik (${decision})`,
+          pic: 'Manajer Logistik (ID 01)',
+          timestamp: getTimestamp(),
+          status: 'BAP DISETUJUI & SELESAI',
+          photo_label: 'Dokumen BAP Digital Terbit'
+        });
+      }
+
+      addAuditLog('Manajer Logistik (ID 01)', `Menyetujui ${noBap} dengan keputusan: ${decision}.`);
+      showToast(`${noBap} berhasil disetujui (${decision}) dan tersinkron ke seluruh portal!`, 'success');
+      renderAll();
+    }
+
+    function renderChart() {
+      const canvas = document.getElementById('stockChart');
+      if (!canvas || typeof Chart === 'undefined') return;
+
+      let good = 0, reserved = 0, quarantine = 0, lost = 0;
+      state.inventory.forEach(i => {
+        good += i.good_stock;
+        reserved += i.reserved_stock;
+        quarantine += i.quarantine_stock;
+        lost += i.lost_stock;
+      });
+
+      if (stockChartInstance) {
+        stockChartInstance.destroy();
+      }
+
+      stockChartInstance = new Chart(canvas, {
+        type: 'doughnut',
+        data: {
+          labels: ['Stok Layak Pakai', 'Stok Terkunci', 'Karantina (Rusak)', 'Barang Hilang'],
+          datasets: [{
+            data: [good, reserved, quarantine, lost],
+            backgroundColor: ['#06b6d4', '#0284c7', '#f59e0b', '#ef4444'],
+            borderWidth: 2,
+            borderColor: '#ffffff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '64%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                boxWidth: 12,
+                font: { family: 'Inter', size: 11, weight: '600' }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    // =========================================================================
+    // RENDER DASHBOARD 02: ADMIN GUDANG & KURIR
+    // =========================================================================
+    function renderDashboard02() {
+      const tasksContainer = document.getElementById('e3-tasks-container');
+      const invTable = document.getElementById('e3-inventory-table');
+      if (!tasksContainer || !invTable) return;
+
+      const qcCount = state.cards.filter(c => c.status_card === 'TERVERIFIKASI').length;
+      const transitCount = state.cards.filter(c => c.status_card === 'SIAP_KIRIM' || c.status_card === 'DIKIRIM').length;
+
+      document.getElementById('w-kpi-qc').textContent = qcCount;
+      document.getElementById('w-kpi-transit').textContent = transitCount;
+      document.getElementById('w-kpi-sku').textContent = state.inventory.length;
+      document.getElementById('e3-tasks-count').textContent = `${state.cards.length} Tugas`;
+
+      tasksContainer.innerHTML = '';
+      state.cards.forEach(card => {
+        let actionBtn = '';
+        let badgeCls = 'bg-slate-100 text-slate-700';
+        let statusText = 'Menunggu QC Gudang';
+
+        if (card.status_card === 'TERVERIFIKASI') {
+          statusText = 'Tahap 1: Menunggu QC & Foto Pre-Pack';
+          badgeCls = 'bg-amber-100 text-amber-800';
+          actionBtn = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'QC_PACK')" class="bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5">
+              <i class="fa-solid fa-camera"></i> Proses QC & Foto Pre-Pack
+            </button>`;
+        } else if (card.status_card === 'SIAP_KIRIM') {
+          statusText = 'Tahap 2: Lolos QC — Siap Diserahkan ke Kurir';
+          badgeCls = 'bg-sky-100 text-sky-800';
+          actionBtn = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'HANDOVER_KURIR')" class="bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5">
+              <i class="fa-solid fa-qrcode"></i> Scan Serah Terima ke Kurir
+            </button>`;
+        } else if (card.status_card === 'DIKIRIM') {
+          statusText = 'Tahap 3: Dalam Perjalanan Armada Kurir';
+          badgeCls = 'bg-blue-100 text-blue-800';
+          actionBtn = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'ARRIVE_UNIT')" class="bg-indigo-700 hover:bg-indigo-800 text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5">
+              <i class="fa-solid fa-location-dot"></i> Konfirmasi Tiba di Lokasi Unit
+            </button>`;
+        } else if (card.status_card === 'DITERIMA') {
+          statusText = 'Tiba di Tujuan — Menunggu Tanda Tangan e-POD Unit (ID 04)';
+          badgeCls = 'bg-indigo-100 text-indigo-800';
+          actionBtn = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'VIEW_ONLY')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-2 rounded-xl transition">
+              <i class="fa-solid fa-route mr-1"></i>Lihat Riwayat (${card.coc_logs.length})
+            </button>`;
+        } else if (card.status_card === 'INSIDEN_BAP') {
+          statusText = `Insiden Dilaporkan (${card.no_bap || 'BAP'})`;
+          badgeCls = 'bg-rose-100 text-rose-800';
+          actionBtn = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'VIEW_ONLY')" class="bg-rose-100 hover:bg-rose-200 text-rose-800 text-xs font-bold px-3 py-2 rounded-xl transition">
+              <i class="fa-solid fa-triangle-exclamation mr-1"></i>Lihat Log Insiden
+            </button>`;
+        } else {
+          statusText = 'Selesai (BAST Terbit)';
+          badgeCls = 'bg-emerald-100 text-emerald-800';
+          actionBtn = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'VIEW_ONLY')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-2 rounded-xl transition">
+              <i class="fa-solid fa-check-double mr-1"></i>Arsip Selesai
+            </button>`;
+        }
+
+        const el = document.createElement('div');
+        el.className = 'p-4 rounded-xl border border-cyan-200/80 bg-cyan-50/40 flex flex-wrap items-center justify-between gap-4';
+        el.innerHTML = `
+          <div class="flex items-start gap-3.5 flex-1 min-w-[260px]">
+            <img onclick="openLightbox('${getItemPhoto(card.sku)}', '${card.item_name} (${card.sku})', '${card.no_mr} (${card.qty} unit) — Tujuan: ${card.unit}')" src="${getItemPhoto(card.sku)}" alt="${card.item_name}" class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover border border-cyan-200 bg-white cursor-pointer hover:scale-105 transition flex-shrink-0" />
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-extrabold text-cyan-950 bg-cyan-100 px-2.5 py-0.5 rounded-md">${card.no_mr} • ${card.qr_code}</span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${badgeCls}">${statusText}</span>
+              </div>
+              <h4 class="text-sm font-extrabold text-slate-900">${card.item_name} — ${card.qty} Unit</h4>
+              <p class="text-xs text-slate-600">Tujuan: <strong>${card.unit}</strong> (${card.pemohon}) • PIC Terakhir: <strong>${card.pic_terakhir}</strong></p>
+            </div>
+          </div>
+          <div>${actionBtn}</div>
+        `;
+        tasksContainer.appendChild(el);
+      });
+
+      invTable.innerHTML = '';
+      state.inventory.forEach(item => {
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-amber-50/40 transition';
+        tr.innerHTML = `
+          <td class="py-3 px-3">
+            <div class="flex items-center gap-3">
+              <img onclick="openLightbox('${getItemPhoto(item.sku)}', '${item.name} (${item.sku})', 'Stok Layak: ${item.good_stock} unit • Terkunci: ${item.reserved_stock} unit')" src="${getItemPhoto(item.sku)}" alt="${item.name}" class="w-12 h-12 rounded-xl object-cover border border-slate-200 bg-white cursor-pointer hover:scale-105 transition flex-shrink-0" />
+              <div>
+                <span class="text-[11px] font-bold text-teal-800">${item.sku}</span>
+                <div class="font-bold text-slate-900">${item.name}</div>
+              </div>
+            </div>
+          </td>
+          <td class="py-3 px-3 text-xs text-slate-600">${item.category}</td>
+          <td class="py-3 px-3 text-center"><span class="font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">${item.good_stock}</span></td>
+          <td class="py-3 px-3 text-center"><span class="font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg">${item.reserved_stock}</span></td>
+          <td class="py-3 px-3 text-center"><span class="font-bold ${item.quarantine_stock > 0 ? 'text-amber-800 bg-amber-100' : 'text-slate-400'} px-2.5 py-1 rounded-lg">${item.quarantine_stock}</span></td>
+          <td class="py-3 px-3 text-center"><span class="font-bold ${item.lost_stock > 0 ? 'text-rose-700 bg-rose-100' : 'text-slate-400'} px-2.5 py-1 rounded-lg">${item.lost_stock}</span></td>
+        `;
+        invTable.appendChild(tr);
+      });
+    }
+
+    function syncBodyScrollLock() {
+      const modalIds = ['handover-modal', 'inbound-modal', 'photo-lightbox-modal'];
+      const anyOpen = modalIds.some(id => {
+        const el = document.getElementById(id);
+        return el && !el.classList.contains('hidden');
+      });
+      document.body.style.overflow = anyOpen ? 'hidden' : '';
+    }
+
+    function openInboundModal() {
+      document.getElementById('inbound-modal').classList.remove('hidden');
+      syncBodyScrollLock();
+    }
+    function closeInboundModal() {
+      document.getElementById('inbound-modal').classList.add('hidden');
+      syncBodyScrollLock();
+    }
+
+    function handleInboundSubmit(e) {
+      e.preventDefault();
+      const vendor = document.getElementById('inb-vendor').value;
+      const sku = document.getElementById('inb-sku').value;
+      const goodQty = parseInt(document.getElementById('inb-good').value, 10) || 0;
+      const badQty = parseInt(document.getElementById('inb-bad').value, 10) || 0;
+
+      const item = state.inventory.find(i => i.sku === sku);
+      if (!item) return;
+
+      item.good_stock += goodQty;
+      item.quarantine_stock += badQty;
+
+      const grnNo = `GRN-2026-${Math.floor(100 + Math.random() * 899)}`;
+      addAuditLog('Admin Gudang (ID 02)', `QC Inbound ${grnNo} dari ${vendor}: +${goodQty} unit layak, +${badQty} unit cacat masuk karantina.`);
+
+      if (badQty > 0) {
+        const bapNo = `BAP-2026-${Math.floor(20 + Math.random() * 80)}`;
+        state.baps.unshift({
+          no_bap: bapNo,
+          no_mr: grnNo,
+          no_do: 'SJ-VENDOR-INB',
+          sku: item.sku,
+          item_name: item.name,
+          unit_pemohon: 'Gudang Pusat (Inbound)',
+          vendor_name: vendor,
+          jenis_insiden: 'Rusak Saat QC Inbound',
+          qty_utuh: goodQty,
+          qty_rusak: badQty,
+          qty_hilang: 0,
+          nilai_kerugian: badQty * item.unitPrice,
+          pic_terakhir: `Supplier: ${vendor}`,
+          kronologi: `Ditemukan ${badQty} unit cacat fisik saat bongkar muat QC Inbound dari ${vendor}.`,
+          foto_bukti: makeProductPhoto('incident_generic'),
+          status_approval: 'PENDING_MANAGER',
+          keputusan: null,
+          catatan_manajer: '',
+          vendor_confirmed: false,
+          created_at: getTimestamp()
+        });
+        showToast(`QC Inbound dicatat! ${badQty} unit cacat masuk Karantina & ${bapNo} dikirim ke Manajer (ID 01).`, 'warning');
+      } else {
+        showToast(`QC Inbound berhasil! +${goodQty} unit ditambahkan ke Stok Layak Gudang.`, 'success');
+      }
+
+      closeInboundModal();
+      renderAll();
+    }
+
+    // =========================================================================
+    // RENDER DASHBOARD 03: SUPPLIER / VENDOR
+    // =========================================================================
+    function renderDashboard03() {
+      const returList = document.getElementById('e2-retur-list');
+      const poList = document.getElementById('e2-po-list');
+
+      const vendorBaps = state.baps.filter(b => b.keputusan === 'RETUR_SUPPLIER' || b.jenis_insiden.includes('Inbound') || b.status_approval === 'PENDING_MANAGER');
+      const pendingPoCount = state.vendorPOs.filter(p => p.status === 'MENUNGGU_PENGIRIMAN_VENDOR').length;
+
+      document.getElementById('v-kpi-po').textContent = pendingPoCount;
+      document.getElementById('v-kpi-retur').textContent = vendorBaps.length;
+      document.getElementById('e2-retur-count').textContent = `${vendorBaps.length} Dokumen`;
+      document.getElementById('e2-po-count').textContent = `${state.vendorPOs.length} Pesanan`;
+
+      if (vendorBaps.length === 0) {
+        returList.innerHTML = `<div class="p-6 text-center text-xs text-slate-400 border-2 border-dashed border-slate-200 rounded-xl">Belum ada klaim retur barang rusak ke vendor.</div>`;
+      } else {
+        returList.innerHTML = '';
+        vendorBaps.forEach(bap => {
+          const isApprovedForRetur = bap.status_approval === 'APPROVED' && bap.keputusan === 'RETUR_SUPPLIER';
+          const card = document.createElement('div');
+          card.className = 'p-4 rounded-xl border border-amber-200 bg-amber-50/40 space-y-3';
+
+          let btnHtml = '';
+          if (bap.vendor_confirmed) {
+            btnHtml = `<div class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-2 rounded-lg"><i class="fa-solid fa-circle-check mr-1"></i> Retur Diterima Vendor & Unit Pengganti Telah Dikirim ke Gudang</div>`;
+          } else if (isApprovedForRetur) {
+            btnHtml = `
+              <button onclick="confirmVendorRetur('${bap.no_bap}')" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold py-2.5 px-3 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-truck-fast"></i> Konfirmasi Retur & Kirim Unit Pengganti ke Gudang
+              </button>`;
+          } else {
+            btnHtml = `<div class="text-[11px] font-semibold text-amber-800 bg-amber-100/80 px-3 py-2 rounded-lg"><i class="fa-solid fa-hourglass-half mr-1"></i> Menunggu Persetujuan Retur dari Manajer Logistik (ID 01)</div>`;
+          }
+
+          card.innerHTML = `
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold text-rose-700 bg-rose-100 px-2.5 py-0.5 rounded-md">${bap.no_bap}</span>
+              <span class="text-xs font-semibold text-slate-600">${bap.vendor_name || 'Mitra Supplier'}</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <img onclick="openLightbox('${getItemPhoto(bap.sku)}', '${bap.item_name} (${bap.sku})', 'Foto Standar Produk Utuh')" src="${getItemPhoto(bap.sku)}" alt="Foto Produk" class="col-span-1 w-full h-36 object-cover rounded-xl border border-slate-200 bg-white cursor-pointer hover:opacity-95" />
+              <img onclick="openLightbox('${bap.foto_bukti}', 'Bukti Kerusakan ${bap.no_bap}', 'Klaim Retur ${bap.qty_rusak} Unit Cacat')" src="${bap.foto_bukti}" alt="Bukti Kerusakan" class="col-span-2 w-full h-36 object-cover rounded-xl border border-rose-300 cursor-pointer hover:opacity-95" />
+            </div>
+            <div>
+              <h4 class="text-sm font-extrabold text-slate-900">${bap.item_name}</h4>
+              <p class="text-xs text-slate-700 mt-0.5">Jumlah Klaim Rusak: <strong>${bap.qty_rusak} unit</strong> • ${bap.kronologi}</p>
+            </div>
+            ${btnHtml}
+          `;
+          returList.appendChild(card);
+        });
+      }
+
+      if (state.vendorPOs.length === 0) {
+        poList.innerHTML = `<div class="p-6 text-center text-xs text-slate-400 border-2 border-dashed border-slate-200 rounded-xl">Tidak ada Purchase Order aktif.</div>`;
+      } else {
+        poList.innerHTML = '';
+        state.vendorPOs.forEach(po => {
+          const isSent = po.status === 'DIKIRIM_KE_GUDANG';
+          const el = document.createElement('div');
+          el.className = 'p-4 rounded-xl border border-emerald-200/80 bg-emerald-50/30 space-y-2.5';
+          el.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-emerald-900 bg-emerald-100 px-2.5 py-0.5 rounded-md">${po.no_po}</span>
+              <span class="text-[11px] font-bold ${isSent ? 'text-emerald-700' : 'text-amber-700'}">${isSent ? 'Sudah Diterima Gudang (QC Lolos)' : 'Menunggu Pengiriman Vendor'}</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <img onclick="openLightbox('${getItemPhoto(po.sku)}', '${po.item_name} (${po.sku})', 'Pesanan Pembelian ${po.no_po} — ${po.qty} Unit')" src="${getItemPhoto(po.sku)}" alt="${po.item_name}" class="w-16 h-16 rounded-xl object-cover border border-emerald-200 bg-white cursor-pointer hover:scale-105 transition flex-shrink-0" />
+              <div>
+                <h4 class="text-sm font-extrabold text-slate-900">${po.item_name} — ${po.qty} Unit</h4>
+                <p class="text-xs text-slate-600">Supplier: <strong>${po.vendor}</strong> • Referensi: ${po.ref_doc}</p>
+              </div>
+            </div>
+            ${isSent
+              ? `<div class="text-xs text-emerald-700 font-semibold"><i class="fa-solid fa-check-double mr-1"></i>Surat Jalan telah diterima & stok layak gudang bertambah +${po.qty} unit.</div>`
+              : `<button onclick="dispatchVendorPO('${po.no_po}')" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold py-2.5 px-3 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-truck"></i> Kirim Barang & Terbitkan Surat Jalan ke Gudang
+                </button>`
+            }
+          `;
+          poList.appendChild(el);
+        });
+      }
+    }
+
+    function confirmVendorRetur(noBap) {
+      const bap = state.baps.find(b => b.no_bap === noBap);
+      if (!bap) return;
+      bap.vendor_confirmed = true;
+
+      const item = state.inventory.find(i => i.sku === bap.sku);
+      if (item && bap.qty_rusak > 0) {
+        item.good_stock += bap.qty_rusak;
+      }
+
+      addAuditLog('Mitra Supplier (ID 03)', `Menyetujui retur ${noBap} dan mengirimkan ${bap.qty_rusak} unit pengganti ke Gudang Pusat.`);
+      showToast(`Retur ${noBap} selesai! ${bap.qty_rusak} unit pengganti telah masuk ke Stok Layak Gudang (ID 02).`, 'success');
+      renderAll();
+    }
+
+    function dispatchVendorPO(noPo) {
+      const po = state.vendorPOs.find(p => p.no_po === noPo);
+      if (!po || po.status === 'DIKIRIM_KE_GUDANG') return;
+
+      po.status = 'DIKIRIM_KE_GUDANG';
+      const item = state.inventory.find(i => i.sku === po.sku);
+      if (item) {
+        item.good_stock += po.qty;
+      }
+
+      addAuditLog('Mitra Supplier (ID 03)', `Mengirimkan pesanan ${noPo} (${po.qty} unit ${po.item_name}) ke Gudang Pusat.`);
+      showToast(`Surat Jalan ${noPo} diterima Gudang (ID 02)! Stok Layak bertambah +${po.qty} unit.`, 'success');
+      renderAll();
+    }
+
+    // =========================================================================
+    // RENDER DASHBOARD 04: UNIT PEMOHON / PENERIMA
+    // =========================================================================
+    function populateSkuDropdowns() {
+      const mrSelect = document.getElementById('mr-sku');
+      const inbSelect = document.getElementById('inb-sku');
+      const prevVal = mrSelect.value;
+
+      mrSelect.innerHTML = '';
+      inbSelect.innerHTML = '';
+
+      state.inventory.forEach(item => {
+        const opt1 = document.createElement('option');
+        opt1.value = item.sku;
+        opt1.textContent = `${item.name} (Stok Layak: ${item.good_stock} unit)`;
+        mrSelect.appendChild(opt1);
+
+        const opt2 = document.createElement('option');
+        opt2.value = item.sku;
+        opt2.textContent = `${item.sku} — ${item.name}`;
+        inbSelect.appendChild(opt2);
+      });
+
+      if (prevVal) mrSelect.value = prevVal;
+      updateMrStockHint();
+    }
+
+    function updateMrStockHint() {
+      const sku = document.getElementById('mr-sku').value;
+      const item = state.inventory.find(i => i.sku === sku);
+      if (item) {
+        document.getElementById('mr-available-qty').textContent = `${item.good_stock} unit`;
+        const previewImg = document.getElementById('mr-item-preview-img');
+        const previewSku = document.getElementById('mr-item-preview-sku');
+        const previewName = document.getElementById('mr-item-preview-name');
+        if (previewImg) previewImg.src = getItemPhoto(item.sku);
+        if (previewSku) previewSku.textContent = `${item.sku} • ${item.category}`;
+        if (previewName) previewName.textContent = item.name;
+      }
+    }
+
+    function openCurrentMrPhotoLightbox() {
+      const sku = document.getElementById('mr-sku').value;
+      const item = state.inventory.find(i => i.sku === sku);
+      if (item) {
+        openLightbox(getItemPhoto(item.sku), `${item.name} (${item.sku})`, `Kategori: ${item.category} • Stok Layak Gudang: ${item.good_stock} unit`);
+      }
+    }
+
+    function handleCreateMR(e) {
+      e.preventDefault();
+      const unit = document.getElementById('mr-unit').value;
+      const pic = document.getElementById('mr-pic').value.trim();
+      const sku = document.getElementById('mr-sku').value;
+      const qty = parseInt(document.getElementById('mr-qty').value, 10);
+      const notes = document.getElementById('mr-notes').value.trim();
+
+      const item = state.inventory.find(i => i.sku === sku);
+      if (!item) return;
+
+      if (qty <= 0 || qty > item.good_stock) {
+        showToast(`Permintaan (${qty} unit) melebihi stok layak tersedia (${item.good_stock} unit).`, 'error');
+        return;
+      }
+
+      item.good_stock -= qty;
+      item.reserved_stock += qty;
+
+      const seq = 201 + state.cards.length;
+      const no_mr = `MR-2026-${seq}`;
+      const no_do = `DO-2026-${seq}`;
+      const qr_code = `QR-PKG-2026-0${seq}`;
+      const nowStr = getTimestamp();
+
+      state.cards.unshift({
+        no_mr,
+        no_do,
+        qr_code,
+        unit,
+        pemohon: pic,
+        sku: item.sku,
+        item_name: item.name,
+        qty,
+        status_card: 'TERVERIFIKASI',
+        flag_insiden: false,
+        pic_terakhir: pic,
+        notes,
+        created_at: nowStr,
+        coc_logs: [
+          {
+            step: '1. Permintaan Terverifikasi & Stok Layak Dikunci',
+            pic,
+            timestamp: nowStr,
+            status: `TERVERIFIKASI (${qty} unit dikunci)`,
+            photo_label: 'Label QR Paket Dibuat'
+          }
+        ]
+      });
+
+      addAuditLog(`${unit} (ID 04)`, `Mengajukan ${no_mr} (${qty} unit ${item.name}). Stok layak dikunci otomatis.`);
+      showToast(`Permintaan ${no_mr} berhasil diajukan! Tugas penyiapan barang dikirim ke akun Admin Gudang (ID 02).`, 'success');
+      renderAll();
+    }
+
+    function renderDashboard04() {
+      const container = document.getElementById('e1-cards-container');
+      document.getElementById('e1-shipments-count').textContent = `${state.cards.length} Transaksi`;
+      container.innerHTML = '';
+
+      state.cards.forEach(card => {
+        const statusLabels = {
+          TERVERIFIKASI: { text: 'Menunggu QC & Packing Gudang (ID 02)', badge: 'bg-slate-100 text-slate-700' },
+          SIAP_KIRIM: { text: 'Siap Diserahkan ke Kurir (ID 02)', badge: 'bg-sky-100 text-sky-800' },
+          DIKIRIM: { text: 'Sedang Dalam Perjalanan Kurir', badge: 'bg-amber-100 text-amber-800' },
+          DITERIMA: { text: 'Paket Tiba — Menunggu Verifikasi e-POD Anda', badge: 'bg-indigo-100 text-indigo-800' },
+          SELESAI: { text: 'Selesai — BAST Digital Terbit', badge: 'bg-emerald-100 text-emerald-800' },
+          INSIDEN_BAP: { text: `Dalam Investigasi Insiden (${card.no_bap || 'BAP'})`, badge: 'bg-rose-100 text-rose-800' }
+        };
+
+        const st = statusLabels[card.status_card] || statusLabels.TERVERIFIKASI;
+
+        let actionButtons = '';
+        if (card.status_card === 'DITERIMA' || card.status_card === 'DIKIRIM') {
+          actionButtons = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'VERIFY_EPOD')" class="bg-sky-700 hover:bg-sky-800 text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5">
+              <i class="fa-solid fa-signature"></i> Verifikasi Penerimaan (e-POD) / Lapor Insiden
+            </button>`;
+        } else {
+          actionButtons = `
+            <button onclick="openHandoverModal('${card.no_mr}', 'VIEW_ONLY')" class="bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold px-3 py-2 rounded-xl transition flex items-center gap-1.5">
+              <i class="fa-solid fa-route"></i> Lihat Jejak Serah Terima (${card.coc_logs.length})
+            </button>`;
+        }
+
+        const el = document.createElement('div');
+        el.className = `p-4 rounded-xl border ${card.status_card === 'INSIDEN_BAP' ? 'border-rose-300 bg-rose-50/40' : 'border-sky-200/80 bg-sky-50/30'} flex flex-wrap items-center justify-between gap-4`;
+        el.innerHTML = `
+          <div class="flex items-start gap-3.5 flex-1 min-w-[260px]">
+            <img onclick="openLightbox('${getItemPhoto(card.sku)}', '${card.item_name} (${card.sku})', 'Permintaan ${card.no_mr} (${card.qty} unit) — ${card.unit}')" src="${getItemPhoto(card.sku)}" alt="${card.item_name}" class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover border border-sky-200 bg-white cursor-pointer hover:scale-105 transition flex-shrink-0" />
+            <div class="space-y-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-extrabold text-sky-900 bg-sky-100 px-2.5 py-0.5 rounded-md">${card.no_mr}</span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${st.badge}">${st.text}</span>
+              </div>
+              <h4 class="text-sm font-extrabold text-slate-900">${card.item_name} — ${card.qty} Unit</h4>
+              <p class="text-xs text-slate-600"><i class="fa-solid fa-building mr-1 text-slate-400"></i>${card.unit} • Pemohon: <strong>${card.pemohon}</strong></p>
+              <p class="text-[11px] text-slate-500"><i class="fa-solid fa-user-check mr-1 text-sky-700"></i>Posisi / PIC Scan Terakhir: <strong>${card.pic_terakhir}</strong></p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            ${actionButtons}
+          </div>
+        `;
+        container.appendChild(el);
+      });
+    }
+
+    // =========================================================================
+    // SHARED HANDOVER MODAL (QC, QR SCAN, e-POD & INCIDENT REPORTING)
+    // =========================================================================
+    function openHandoverModal(noMr, stage) {
+      const card = state.cards.find(c => c.no_mr === noMr);
+      if (!card) return;
+
+      document.getElementById('handover-mr-id').value = noMr;
+      document.getElementById('handover-stage').value = stage;
+      document.getElementById('modal-handover-subtitle').textContent = `${card.no_mr} • ${card.unit} (${card.qty} unit)`;
+      document.getElementById('handover-qr').value = card.qr_code;
+      document.getElementById('modal-item-photo').src = getItemPhoto(card.sku);
+      document.getElementById('modal-item-title').textContent = `${card.item_name} (${card.sku})`;
+      document.getElementById('modal-item-meta').textContent = `Jumlah: ${card.qty} Unit • Tujuan: ${card.unit}`;
+
+      const timeline = document.getElementById('modal-coc-timeline');
+      timeline.innerHTML = card.coc_logs.map(log => `
+        <div class="flex items-start gap-2.5 bg-white p-2.5 rounded-lg border border-slate-200/80">
+          <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+          <div class="flex-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-800">${log.step}</span>
+              <span class="text-[10px] text-slate-400">${log.timestamp}</span>
+            </div>
+            <div class="text-slate-600">Petugas: <strong>${log.pic}</strong> • Status: <span class="font-semibold text-blue-700">${log.status}</span></div>
+            <div class="text-[11px] text-emerald-700 mt-0.5"><i class="fa-solid fa-image mr-1"></i>${log.photo_label}</div>
+          </div>
+        </div>
+      `).join('');
+
+      const form = document.getElementById('handover-form');
+      const epodBox = document.getElementById('epod-sign-box');
+      const titleEl = document.getElementById('modal-handover-title');
+      const submitBtn = document.getElementById('handover-submit-btn');
+
+      document.querySelector('input[name="photo-evidence"][value="UTUH"]').checked = true;
+      toggleIncidentFields();
+
+      if (stage === 'VIEW_ONLY') {
+        form.classList.add('hidden');
+        titleEl.textContent = `Jejak Serah Terima Berantai — ${card.no_mr}`;
+      } else {
+        form.classList.remove('hidden');
+        epodBox.classList.add('hidden');
+
+        if (stage === 'QC_PACK') {
+          titleEl.textContent = 'Quality Check (QC) & Foto Pre-Pack Gudang';
+          document.getElementById('handover-pic').value = 'Admin Gudang (Rizky Pratama)';
+          submitBtn.innerHTML = '<i class="fa-solid fa-box-check"></i> Simpan Foto Pre-Pack -> Siap Kirim';
+        } else if (stage === 'HANDOVER_KURIR') {
+          titleEl.textContent = 'Serah Terima Estafet: Gudang ke Armada Kurir';
+          document.getElementById('handover-pic').value = 'Kurir Armada (Dimas Saputra - ARM-04)';
+          submitBtn.innerHTML = '<i class="fa-solid fa-truck-arrow-right"></i> Konfirmasi Scan Kurir -> Kirim';
+        } else if (stage === 'ARRIVE_UNIT') {
+          titleEl.textContent = 'Konfirmasi Armada Tiba di Lokasi Unit';
+          document.getElementById('handover-pic').value = 'Kurir Armada (Dimas Saputra - ARM-04)';
+          submitBtn.innerHTML = '<i class="fa-solid fa-location-dot"></i> Tiba di Tujuan -> Serahkan ke Unit (ID 04)';
+        } else if (stage === 'VERIFY_EPOD') {
+          titleEl.textContent = 'Verifikasi Penerimaan Barang & Tanda Tangan e-POD';
+          document.getElementById('handover-pic').value = card.pemohon;
+          document.getElementById('handover-sign').value = card.pemohon;
+          epodBox.classList.remove('hidden');
+          clearSignaturePad();
+          submitBtn.innerHTML = '<i class="fa-solid fa-file-signature"></i> Selesaikan e-POD & Terbitkan BAST';
+        }
+      }
+
+      document.getElementById('handover-modal').classList.remove('hidden');
+      syncBodyScrollLock();
+    }
+
+    function closeHandoverModal() {
+      document.getElementById('handover-modal').classList.add('hidden');
+      syncBodyScrollLock();
+    }
+
+    function toggleIncidentFields() {
+      const selected = document.querySelector('input[name="photo-evidence"]:checked').value;
+      document.getElementById('incident-input-box').classList.toggle('hidden', selected !== 'INSIDEN');
+    }
+
+    function submitHandoverStep(e) {
+      e.preventDefault();
+      const noMr = document.getElementById('handover-mr-id').value;
+      const stage = document.getElementById('handover-stage').value;
+      const pic = document.getElementById('handover-pic').value.trim();
+      const condition = document.querySelector('input[name="photo-evidence"]:checked').value;
+
+      const card = state.cards.find(c => c.no_mr === noMr);
+      const item = state.inventory.find(i => i.sku === card.sku);
+      if (!card || !item) return;
+
+      const nowStr = getTimestamp();
+
+      if (condition === 'INSIDEN') {
+        const qtyDamaged = parseInt(document.getElementById('inc-qty-damaged').value, 10) || 0;
+        const qtyLost = parseInt(document.getElementById('inc-qty-lost').value, 10) || 0;
+        const desc = document.getElementById('inc-desc').value.trim();
+
+        if (qtyDamaged + qtyLost <= 0 || qtyDamaged + qtyLost > card.qty) {
+          showToast(`Jumlah rusak + hilang harus antara 1 s.d. ${card.qty} unit.`, 'error');
+          return;
+        }
+
+        const qtyUtuh = card.qty - (qtyDamaged + qtyLost);
+        item.reserved_stock = Math.max(0, item.reserved_stock - card.qty);
+        item.quarantine_stock += qtyDamaged;
+        item.lost_stock += qtyLost;
+
+        const bapNo = `BAP-2026-0${Math.floor(15 + Math.random() * 80)}`;
+        const lastResponsiblePic = card.pic_terakhir;
+
+        card.status_card = 'INSIDEN_BAP';
+        card.flag_insiden = true;
+        card.no_bap = bapNo;
+        card.coc_logs.push({
+          step: 'Insiden Kerusakan / Selisih Dilaporkan',
+          pic,
+          timestamp: nowStr,
+          status: `INSIDEN (${qtyDamaged} Rusak, ${qtyLost} Hilang)`,
+          photo_label: `Foto Bukti — ${desc}`
+        });
+
+        state.baps.unshift({
+          no_bap: bapNo,
+          no_mr: card.no_mr,
+          no_do: card.no_do,
+          sku: item.sku,
+          item_name: item.name,
+          unit_pemohon: card.unit,
+          vendor_name: 'PT Nusantara Medika & Lab',
+          jenis_insiden: qtyLost > 0 && qtyDamaged > 0 ? 'Rusak & Hilang' : qtyLost > 0 ? 'Barang Hilang' : 'Barang Rusak',
+          qty_utuh: qtyUtuh,
+          qty_rusak: qtyDamaged,
+          qty_hilang: qtyLost,
+          nilai_kerugian: (qtyDamaged + qtyLost) * item.unitPrice,
+          pic_terakhir: lastResponsiblePic,
+          kronologi: desc,
+          foto_bukti: makeProductPhoto('incident_generic'),
+          status_approval: 'PENDING_MANAGER',
+          keputusan: null,
+          catatan_manajer: '',
+          vendor_confirmed: false,
+          created_at: nowStr
+        });
+
+        addAuditLog(pic, `Melaporkan insiden pada ${card.no_mr}. ${bapNo} diterbitkan ke akun Manajer Logistik (ID 01).`);
+        closeHandoverModal();
+        showToast(`Insiden dicatat! Stok dibekukan & ${bapNo} diterbitkan untuk persetujuan Manajer Logistik (ID 01).`, 'error');
+        renderAll();
+        return;
+      }
+
+      if (stage === 'QC_PACK') {
+        card.status_card = 'SIAP_KIRIM';
+        card.pic_terakhir = pic;
+        card.coc_logs.push({
+          step: '2. QC & Foto Kondisi Pre-Pack',
+          pic,
+          timestamp: nowStr,
+          status: `UTUH (${card.qty}/${card.qty})`,
+          photo_label: 'Foto Segel & Kondisi Fisik 100% Utuh'
+        });
+        addAuditLog('Admin Gudang (ID 02)', `Menyelesaikan QC Pre-Pack untuk ${card.no_mr}. Siap diserahkan ke kurir.`);
+        showToast(`${card.no_mr} lolos QC Pre-Pack & siap diserahkan ke kurir.`, 'success');
+      } else if (stage === 'HANDOVER_KURIR') {
+        card.status_card = 'DIKIRIM';
+        card.pic_terakhir = pic;
+        card.coc_logs.push({
+          step: '3. Serah Terima Estafet Gudang ke Kurir',
+          pic,
+          timestamp: nowStr,
+          status: `UTUH (${card.qty}/${card.qty})`,
+          photo_label: 'Scan QR Serah Terima Armada'
+        });
+        addAuditLog('Kurir Armada (ID 02)', `Memindai QR serah terima ${card.no_mr} dan memulai pengiriman ke ${card.unit}.`);
+        showToast(`${card.no_mr} sedang dikirim oleh kurir menuju ${card.unit}.`, 'info');
+      } else if (stage === 'ARRIVE_UNIT') {
+        card.status_card = 'DITERIMA';
+        card.coc_logs.push({
+          step: '4A. Armada Tiba di Lokasi Tujuan',
+          pic,
+          timestamp: nowStr,
+          status: 'MENUNGGU VERIFIKASI e-POD UNIT (ID 04)',
+          photo_label: 'Foto Tiba di Lokasi Unit'
+        });
+        addAuditLog('Kurir Armada (ID 02)', `Tiba di ${card.unit} untuk pengiriman ${card.no_mr}. Menunggu e-POD penerima.`);
+        showToast(`${card.no_mr} telah tiba! Unit Pemohon (ID 04) kini dapat melakukan verifikasi e-POD.`, 'info');
+      } else if (stage === 'VERIFY_EPOD') {
+        const sign = document.getElementById('handover-sign').value.trim() || pic;
+        card.status_card = 'SELESAI';
+        card.pic_terakhir = `${sign} (Penerima e-POD)`;
+        card.coc_logs.push({
+          step: '4B. Verifikasi e-POD & Tanda Tangan Digital Komplit',
+          pic: sign,
+          timestamp: nowStr,
+          status: `SELESAI — 100% UTUH (${card.qty}/${card.qty})`,
+          photo_label: `e-POD Ditandatangani Digital oleh ${sign}`
+        });
+        item.reserved_stock = Math.max(0, item.reserved_stock - card.qty);
+        addAuditLog(`${card.unit} (ID 04)`, `Menyelesaikan e-POD untuk ${card.no_mr} dalam kondisi 100% utuh.`);
+        showToast(`Penerimaan selesai! e-POD terverifikasi & BAST Digital diterbitkan.`, 'success');
+      }
+
+      closeHandoverModal();
+      renderAll();
+    }
+
+    // =========================================================================
+    // LIGHTBOX & HELPERS
+    // =========================================================================
+    function openLightbox(src, title, caption) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-title').textContent = title || 'Detail Foto Barang';
+      document.getElementById('lightbox-caption').textContent = caption || 'Dokumentasi Visual Barang Lestari Logistik';
+      document.getElementById('photo-lightbox-modal').classList.remove('hidden');
+      syncBodyScrollLock();
+    }
+
+    function closeLightbox() {
+      document.getElementById('photo-lightbox-modal').classList.add('hidden');
+      syncBodyScrollLock();
+    }
+
+    function addAuditLog(actor, desc) {
+      const now = new Date();
+      const time = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+      state.auditLogs.unshift({ time, actor, desc });
+    }
+
+    function renderAuditLogs() {
+      const list = document.getElementById('audit-log-list');
+      if (!list) return;
+      list.innerHTML = state.auditLogs.map(item => `
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-2.5">
+          <span class="text-[11px] font-bold text-indigo-800 bg-indigo-100 px-2 py-0.5 rounded">${item.time}</span>
+          <div class="flex-1">
+            <strong class="text-slate-900 mr-1">${item.actor}:</strong>
+            <span class="text-slate-600">${item.desc}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function formatRupiah(num) {
+      return 'Rp ' + (num || 0).toLocaleString('id-ID');
+    }
+
+    function getTimestamp() {
+      const d = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const colors = {
+        success: 'bg-emerald-700 border-emerald-500 text-white',
+        error: 'bg-rose-700 border-rose-500 text-white',
+        warning: 'bg-amber-600 border-amber-400 text-white',
+        info: 'bg-slate-900 border-blue-500 text-white'
+      };
+      const icons = {
+        success: 'fa-circle-check',
+        error: 'fa-triangle-exclamation',
+        warning: 'fa-circle-exclamation',
+        info: 'fa-circle-info'
+      };
+
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-xl shadow-xl border text-xs sm:text-sm font-medium transition-all ${colors[type] || colors.info}`;
+      toast.innerHTML = `
+        <i class="fa-solid ${icons[type] || icons.info} text-base flex-shrink-0"></i>
+        <span class="flex-1">${message}</span>
+      `;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(10px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 4200);
+    }
+  </script>
+
+</body></html>
